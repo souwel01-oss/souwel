@@ -152,10 +152,10 @@ export default async function QuoteDetailPage({ params }: { params: Promise<{ id
                   {priced ? (
                     <>
                       <td className="text-muted-foreground px-5 py-4 text-right text-[13.5px] tabular-nums sm:px-6">
-                        {item.unitPrice ?? "—"}
+                        {item.unitPrice ?? "-"}
                       </td>
                       <td className="text-foreground px-5 py-4 text-right text-[13.5px] font-semibold tabular-nums sm:px-6">
-                        {item.lineTotal ?? "—"}
+                        {item.lineTotal ?? "-"}
                       </td>
                     </>
                   ) : null}

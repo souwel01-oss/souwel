@@ -488,7 +488,7 @@ const terryRobe = (
   standardSku: string,
   xlSku: string
 ) =>
-  product(`standard-terry-robe-${collar.toLowerCase()}`, `Standard Terry Robe — ${collar}`, {
+  product(`standard-terry-robe-${collar.toLowerCase()}`, `Standard Terry Robe ${collar}`, {
     blend: "100% Cotton",
     facts: [{ label: "Collar", value: collar }],
     variantLabel: "Size",

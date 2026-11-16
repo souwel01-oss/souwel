@@ -140,7 +140,7 @@ export function SpaSalonSpecPicker({
 
       {hasSwatches ? (
         <p className="text-muted-foreground mt-4 text-[12.5px] leading-relaxed">
-          Swatches are indicative only — shades are matched from a physical sample when we quote.
+          Swatches are indicative only, shades are matched from a physical sample when we quote.
         </p>
       ) : null}
 

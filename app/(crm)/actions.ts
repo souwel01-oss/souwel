@@ -365,7 +365,7 @@ export async function respondToQuote(input: unknown): Promise<ActionResult> {
       staff.id,
       "QUOTE_RESPONDED",
       `${quote.reference} ${firstReply ? "quoted" : "re-quoted"} by ${staff.name}${
-        priced.length ? ` — ${priced.length} line${priced.length === 1 ? "" : "s"} priced` : ""
+        priced.length ? `, ${priced.length} line${priced.length === 1 ? "" : "s"} priced` : ""
       }.`
     );
   }

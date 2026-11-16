@@ -222,7 +222,7 @@ export async function submitQuoteRequest(input: unknown): Promise<QuoteRequestRe
               actorId: sessionUser?.id ?? null,
               action: "QUOTE_REQUESTED",
               description: enquiry
-                ? `Quote ${quote.reference} requested — ${enquiry}.`
+                ? `Quote ${quote.reference} requested, ${enquiry}.`
                 : `Quote ${quote.reference} requested with ${merged.length} product${
                     merged.length === 1 ? "" : "s"
                   }.`,

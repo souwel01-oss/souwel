@@ -74,7 +74,7 @@ function EmptyQuotes() {
       <h3 className="font-heading text-foreground mt-5 text-[1.05rem]">No quotations yet</h3>
       <p className="text-muted-foreground mt-2 max-w-md text-[13.5px] leading-relaxed">
         Ask us to price the products you need and the reply will appear here. If you sent a request
-        before creating this account, it is not linked to it — send it again while signed in and we
+        before creating this account, it is not linked to it, send it again while signed in and we
         will pick it up.
       </p>
       <Link

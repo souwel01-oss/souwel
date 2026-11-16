@@ -37,7 +37,7 @@ const heading = Playfair_Display({
 export const metadata: Metadata = {
   metadataBase: new URL(resolveBaseUrl()),
   title: {
-    default: "Souwel — B2B Textile Manufacturing",
+    default: "Souwel | B2B Textile Manufacturing",
     template: "%s | Souwel",
   },
   description:

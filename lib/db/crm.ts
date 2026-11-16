@@ -446,9 +446,9 @@ function toLeadRow(q: LeadRecord): LeadRow {
     // A lead is either a registered customer or a guest submission, and the
     // table has to show both in one column — the whole point of the leads view
     // is that a quote request from someone with no account is still a lead.
-    contactName: q.customerProfile?.contactName ?? q.guestName ?? "—",
-    company: q.customerProfile?.companyName ?? q.guestCompany ?? "—",
-    email: q.customerProfile?.user?.email ?? q.guestEmail ?? "—",
+    contactName: q.customerProfile?.contactName ?? q.guestName ?? "-",
+    company: q.customerProfile?.companyName ?? q.guestCompany ?? "-",
+    email: q.customerProfile?.user?.email ?? q.guestEmail ?? "-",
     isGuest: q.customerProfile === null,
     status: q.status,
     itemCount: names.length,

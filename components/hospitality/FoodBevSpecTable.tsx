@@ -38,12 +38,22 @@ export function FoodBevSpecTable({
   rows,
   showSize,
   unit,
+  size,
+  weight,
 }: {
   productSlug: string;
   rows: FbSpecRow[];
   showSize: boolean;
   unit: QuantityUnit;
+  /** The one size, for a product that has only one: shown as a column. */
+  size?: string | null;
+  /** The sheet's weight, as written; the same on every row. */
+  weight?: string | null;
 }) {
+  const extras = [
+    ...(size ? [{ head: "Size", value: size }] : []),
+    ...(weight ? [{ head: "Weight", value: weight }] : []),
+  ];
   const { lines, setLine, removeLine, quantityOf, selected } = useRangeOrderList();
 
   const href =
@@ -60,6 +70,7 @@ export function FoodBevSpecTable({
     ...(showSize ? ["Size"] : []),
     "Colour",
     "SKU",
+    ...extras.map((e) => e.head),
     ...(showCase ? ["Per case"] : []),
     `Quantity (${unit})`,
     "",
@@ -92,6 +103,7 @@ export function FoodBevSpecTable({
                 row={row}
                 showSize={showSize}
                 showCase={showCase}
+                extras={extras.map((e) => e.value)}
                 unit={unit}
                 listed={quantityOf(row.sku)}
                 highlighted={row.sku === selected}
@@ -198,6 +210,7 @@ function SpecTableRow({
   row,
   showSize,
   showCase,
+  extras,
   unit,
   listed,
   highlighted,
@@ -206,6 +219,7 @@ function SpecTableRow({
   row: FbSpecRow;
   showSize: boolean;
   showCase: boolean;
+  extras: string[];
   unit: QuantityUnit;
   listed: number | null;
   highlighted: boolean;
@@ -248,9 +262,14 @@ function SpecTableRow({
         </span>
       </td>
       <td className="text-foreground/80 px-5 py-3.5 font-mono text-[12.5px]">{row.sku}</td>
+      {extras.map((value, i) => (
+        <td key={i} className="text-foreground/80 px-5 py-3.5 whitespace-nowrap">
+          {value}
+        </td>
+      ))}
       {showCase ? (
         <td className="text-foreground/80 px-5 py-3.5 whitespace-nowrap">
-          {row.step > 1 ? `${row.step} ${unit}` : "—"}
+          {row.step > 1 ? `${row.step} ${unit}` : "-"}
         </td>
       ) : null}
       <td className="px-5 py-3.5">

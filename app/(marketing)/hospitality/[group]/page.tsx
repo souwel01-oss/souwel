@@ -33,7 +33,7 @@ export async function generateMetadata({
   if (!group) return { title: "Not found" };
 
   return {
-    title: `${group.title} — Hospitality`,
+    title: `${group.title} | Hospitality`,
     description: group.description,
     alternates: { canonical: `/hospitality/${group.slug}` },
   };

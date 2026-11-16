@@ -265,7 +265,7 @@ export function QuoteRequestForm({
           <p className="border-premium/40 bg-premium/10 text-foreground rounded-lg border px-4 py-3 text-[14px] leading-relaxed">
             You are asking about <span className="font-semibold">{enquiryName}</span>.{" "}
             {enquiryNote ??
-              "We do not publish a specification for that line yet, so there is nothing to pick below — just add your volumes in the message and send it."}
+              "We do not publish a specification for that line yet, so there is nothing to pick below, just add your volumes in the message and send it."}
           </p>
         ) : null}
 
@@ -294,7 +294,7 @@ export function QuoteRequestForm({
                   <option value="">Select a product…</option>
                   {products.map((p) => (
                     <option key={p.slug} value={p.slug}>
-                      {p.name} — {p.categoryName}
+                      {p.name} ({p.categoryName})
                     </option>
                   ))}
                 </select>

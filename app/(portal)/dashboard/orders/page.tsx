@@ -68,7 +68,7 @@ function EmptyOrders() {
       <h3 className="font-heading text-foreground mt-5 text-[1.05rem]">No orders yet</h3>
       <p className="text-muted-foreground mt-2 max-w-sm text-[13.5px] leading-relaxed">
         Orders appear here once you accept a quotation. Start by asking us to price the products
-        you need — no account details are shared publicly.
+        you need, no account details are shared publicly.
       </p>
       <Link
         href="/"

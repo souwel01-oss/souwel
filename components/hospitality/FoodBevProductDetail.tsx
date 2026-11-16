@@ -180,6 +180,8 @@ export function ProductDetail({ product }: { product: FbProduct }) {
               <FoodBevSpecTable
                 productSlug={product.slug}
                 showSize={sizes.length > 1}
+                size={sizes.length === 1 ? sizes[0] : null}
+                weight={product.weight}
                 unit={unit}
                 rows={product.lines.map((l) => ({
                   sku: l.sku,

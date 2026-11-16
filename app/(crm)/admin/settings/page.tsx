@@ -58,7 +58,7 @@ export default async function SettingsPage() {
     {
       name: "Transactional email",
       detail:
-        "Without it, verification and password-reset links are printed to the server log instead of sent — and email verification is not enforced, so new customers are not locked out.",
+        "Without it, verification and password-reset links are printed to the server log instead of sent, and email verification is not enforced, so new customers are not locked out.",
       ready: Boolean(process.env.RESEND_API_KEY && process.env.AUTH_EMAIL_FROM),
       vars: ["RESEND_API_KEY", "AUTH_EMAIL_FROM"],
     },
@@ -130,7 +130,7 @@ export default async function SettingsPage() {
       <Panel>
         <PanelHeader
           title="Integrations"
-          description="Read from the server's environment. Values are never shown — only whether they are set."
+          description="Read from the server's environment. Values are never shown, only whether they are set."
         />
         <ul className="divide-border/50 divide-y">
           {integrations.map((i) => (

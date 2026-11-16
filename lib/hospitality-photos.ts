@@ -559,8 +559,30 @@ export const LINE_PHOTOS: Record<string, Shot[]> = {
  * client says, the other eight show the range shots above, the same way they
  * showed range stand-ins before.
  */
+const TERRY_NEW = `${DIR}/terry-towels`;
+const CLASSIC_TERRY_NEW: Shot[] = [
+  { src: `${TERRY_NEW}/classic-terry-new.jpg`, alt: "White classic terry towels, folded and draped" },
+];
+
 export const TERRY_PRODUCT_PHOTOS: Record<string, Shot[]> = {
   "cabana-pool-towels": CABANA,
+  // The client's product photographs (New Products folder). Each replaces the
+  // range stand-ins that these constructions showed before.
+  "classic-terry-towels": CLASSIC_TERRY_NEW,
+  "classic-terry-towels-100-cotton": CLASSIC_TERRY_NEW,
+  "classic-terry-towels-80-20-poly": CLASSIC_TERRY_NEW,
+  "classic-dobby-towels": [
+    { src: `${TERRY_NEW}/classic-dobby-new.jpg`, alt: "White classic dobby towels with a woven border" },
+  ],
+  "plain-quad-cam-towel": [
+    { src: `${TERRY_NEW}/plain-quad-cam-new.jpg`, alt: "White plain quad cam towels, stacked" },
+  ],
+  "pique-weave-towel": [
+    { src: `${TERRY_NEW}/pique-weave-new.jpg`, alt: "White pique weave towels with a waffle border" },
+  ],
+  "piano-key-towel": [
+    { src: `${TERRY_NEW}/piano-key-new.jpg`, alt: "White piano key towels with a ribbed border" },
+  ],
 };
 
 /**

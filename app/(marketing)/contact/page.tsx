@@ -53,7 +53,7 @@ function Channel({
 const STEPS = [
   {
     title: "We read it, not a robot",
-    body: "Your message lands directly in front of the team that handles supply — there is no ticket queue in between.",
+    body: "Your message lands directly in front of the team that handles supply, there is no ticket queue in between.",
   },
   {
     title: "We come back with substance",

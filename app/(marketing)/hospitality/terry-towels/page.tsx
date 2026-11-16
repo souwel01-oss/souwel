@@ -8,9 +8,9 @@ import { ProductCard, type HospitalityCardProduct } from "@/components/hospitali
 import { Reveal } from "@/components/animation/Reveal";
 
 export const metadata: Metadata = {
-  title: "Terry Towels — Hospitality",
+  title: "Terry Towels | Hospitality",
   description:
-    "Nine terry constructions for hotel and resort bathrooms — classic terry, dobby, quad cam, pique weave, piano key, cabana pool and sauna — with stock codes, weights and case packs for every size.",
+    "Nine terry constructions for hotel and resort bathrooms, classic terry, dobby, quad cam, pique weave, piano key, cabana pool and sauna, with stock codes, weights and case packs for every size.",
   alternates: { canonical: "/hospitality/terry-towels" },
 };
 
@@ -72,8 +72,8 @@ export default function TerryTowelsPage() {
             </h1>
             <p className="text-muted-foreground mt-5 max-w-2xl text-[15.5px] leading-relaxed text-pretty">
               Every construction on our towel sheet, each made in the sizes a property actually
-              orders. Choose the construction first — it decides how the towel feels and how it
-              holds up in the laundry — then the size, weight and stock code on the product page.
+              orders. Choose the construction first, it decides how the towel feels and how it
+              holds up in the laundry, then the size, weight and stock code on the product page.
             </p>
           </Reveal>
         </div>
@@ -90,7 +90,7 @@ export default function TerryTowelsPage() {
 
           <p className="text-muted-foreground border-border mt-12 border-t pt-6 text-[13px] leading-relaxed">
             Weights and stock codes are quoted as they appear on our towel sheet. Sizes shown are
-            the ones each construction is made in — where a size is not listed against a
+            the ones each construction is made in, where a size is not listed against a
             construction, it is not part of that build.
           </p>
         </div>

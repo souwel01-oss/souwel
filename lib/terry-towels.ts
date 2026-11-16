@@ -248,8 +248,8 @@ export const TERRY_PRODUCTS: TerryProduct[] = [
     blend: "100% Cotton",
     hem: "Blue or Yellow",
     lines: [
-      { ...std("pool-towel", "18 LBS", "PT3060CBNB"), name: "Pool Towel — Blue" },
-      { ...std("pool-towel", "18 LBS", "PT3060CBNY"), name: "Pool Towel — Yellow" },
+      { ...std("pool-towel", "18 LBS", "PT3060CBNB"), name: "Pool Towel Blue" },
+      { ...std("pool-towel", "18 LBS", "PT3060CBNY"), name: "Pool Towel Yellow" },
     ],
   },
   {

@@ -36,7 +36,7 @@ export async function generateMetadata({
   if (!product) return { title: "Not found" };
 
   return {
-    title: `${product.name} — Bed Linen`,
+    title: `${product.name} | Bed Linen`,
     description: `${product.name}${product.blend ? ` in ${product.blend}` : ""}${
       product.hem ? ` with a ${product.hem.toLowerCase()} hem` : ""
     }, made in ${bedSizesCovered(product)

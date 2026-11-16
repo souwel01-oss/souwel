@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/marketing/Hero";
 import { ProductCollection } from "@/components/marketing/ProductCollection";
-import { CategoryCarousel } from "@/components/marketing/CategoryCarousel";
+import { RangeCards } from "@/components/marketing/RangeCards";
 import { VideoSection } from "@/components/marketing/VideoSection";
 import { CoverageMap } from "@/components/marketing/CoverageMap";
 import { Reveal } from "@/components/animation/Reveal";
@@ -54,18 +54,16 @@ export default function HomePage() {
       {/* Hero is above the fold — it animates on load, not on scroll. */}
       <Hero />
 
-      {/* No wrapper here on purpose. Product Collection animates its own parts
-          — heading, then tiles row by row via ScrollTrigger.batch. Fading the
-          whole section in as one block would swallow all of that. */}
-      <ProductCollection />
-
-      <Reveal variant="scale">
-        <CategoryCarousel />
-      </Reveal>
+      <RangeCards />
 
       <Reveal variant="clip">
         <VideoSection />
       </Reveal>
+
+      {/* No wrapper here on purpose. Product Collection animates its own parts
+          — heading, then tiles row by row via ScrollTrigger.batch. Fading the
+          whole section in as one block would swallow all of that. */}
+      <ProductCollection />
 
       {/* Like Product Collection, Coverage animates its own parts — copy, list
           and the map's build-in sequence. A section-level wrapper would fade

@@ -82,8 +82,7 @@ export default async function DashboardPage() {
           Welcome back, {firstNameOf(user.name)}
         </h2>
         <p className="text-muted-foreground mt-2 max-w-xl text-[14px] leading-relaxed">
-          Track quotations, follow orders through production, and keep your company details current
-          — all in one place.
+          Track quotations, follow orders through production, and keep your company details current, all in one place.
         </p>
       </div>
 

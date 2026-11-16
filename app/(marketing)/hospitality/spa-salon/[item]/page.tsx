@@ -50,7 +50,7 @@ export async function generateMetadata({
   if (!product) return { title: "Not found" };
 
   return {
-    title: `${product.name} — Spa Salon`,
+    title: `${product.name} | Spa Salon`,
     description: `${product.name} at ${product.size}${
       product.weight ? `, ${product.weight}` : ""
     }, in ${product.colours.map((c) => c.colour.toLowerCase()).join(", ")}.`,
@@ -159,6 +159,10 @@ function ProductDetail({ product }: { product: SpaSalonProduct }) {
                 productSlug={product.slug}
                 pack={product.pack}
                 rows={colours}
+                facts={[
+                  { label: "Size", value: product.size },
+                  ...(product.weight ? [{ label: "Weight", value: product.weight }] : []),
+                ]}
               />
             </div>
           </div>

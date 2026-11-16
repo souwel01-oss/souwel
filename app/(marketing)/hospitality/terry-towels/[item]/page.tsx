@@ -53,7 +53,7 @@ export async function generateMetadata({
   const family = terryFamiliesNeedingChooser().includes(item) ? getTerryFamily(item) : null;
   if (family?.length) {
     return {
-      title: `${family[0].name} — Terry Towels`,
+      title: `${family[0].name} | Terry Towels`,
       description: `${family[0].name} in ${family.map((p) => p.blend).join(" and ")}. Choose the blend to see sizes and weights.`,
       alternates: { canonical: `${TERRY_BASE}/${item}` },
     };
@@ -63,7 +63,7 @@ export async function generateMetadata({
   if (!product) return { title: "Not found" };
 
   return {
-    title: `${product.name} — ${product.blend}`,
+    title: `${product.name} | ${product.blend}`,
     description: `${product.name} in ${product.blend} with a ${product.hem.toLowerCase()} hem, made in ${terrySizeNames(
       product
     )
@@ -114,7 +114,7 @@ function FamilyChooser({ family }: { family: TerryProduct[] }) {
             </h1>
             <p className="text-muted-foreground mt-5 max-w-2xl text-[15.5px] leading-relaxed text-pretty">
               {name} is made in {family.length} blends. They share a name and a{" "}
-              {family[0].hem.toLowerCase()} hem, and differ in what they are woven from — which
+              {family[0].hem.toLowerCase()} hem, and differ in what they are woven from, which
               changes the weight, the handle and how they come out of a commercial wash. Pick the
               blend to see its sizes.
             </p>

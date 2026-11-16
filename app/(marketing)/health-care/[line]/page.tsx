@@ -43,7 +43,7 @@ export async function generateMetadata({
   if (!line) return { title: "Not found" };
 
   return {
-    title: `${line.name} — Health-Care`,
+    title: `${line.name} | Health-Care`,
     description: line.intro,
     alternates: { canonical: healthCareLineHref(line) },
   };

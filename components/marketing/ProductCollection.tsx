@@ -51,6 +51,8 @@ type Product = {
   palette: [string, string, string];
   /** Grid placement at lg and up. Order in this array drives the packing. */
   span?: string;
+  /** CSS object-position for the photo, where the centre crops out the subject. */
+  focus?: string;
 };
 
 const PRODUCTS: Product[] = [
@@ -58,8 +60,8 @@ const PRODUCTS: Product[] = [
     name: "Napkins",
     tagline: "Simple, Elegant, Reliable",
     href: "/categories/hospitality",
-    image: "/images/products/napkins.jpg",
-    alt: "Folded white linen napkin fabric in soft light",
+    image: "/images/products/napkins-hotel-staff.jpg",
+    alt: "Hotel server in a black vest laying a white napkin on a set table",
     palette: ["#7C9BBE", "#1B3A5C", "#08152A"],
     span: "lg:row-span-3",
   },
@@ -67,8 +69,8 @@ const PRODUCTS: Product[] = [
     name: "Bed Sheets",
     tagline: "Soft Comfort, Every Night",
     href: "/categories/hospitality",
-    image: "/images/products/bed-sheets.jpg",
-    alt: "Bed made up in white sheets and pillows",
+    image: "/images/products/bed-sheets-hd.jpg",
+    alt: "Two housekeepers spreading a fresh white sheet over a hotel bed",
     palette: ["#C99098", "#7A2233", "#3E0B16"],
     span: "lg:col-span-2",
   },
@@ -76,25 +78,28 @@ const PRODUCTS: Product[] = [
     name: "Pillow Covers",
     tagline: "Comfort That Lasts",
     href: "/categories/hospitality",
-    image: "/images/products/pillow-covers.jpg",
-    alt: "White pillows on a made bed",
+    image: "/images/products/pillow-covers-housekeeper.jpg",
+    alt: "Housekeeper arranging pillows on a hotel bed",
     palette: ["#F4ECDD", "#C6B69C", "#8A7A63"],
+    focus: "55% 50%",
   },
   {
-    name: "Industrial Aprons",
+    name: "Aprons",
     tagline: "Tough Enough for the Job",
     href: "/categories/institutional-laundry",
-    image: "/images/products/industrial-aprons.jpg",
-    alt: "White workwear textile laid flat",
+    image: "/images/products/aprons-chef-close.jpg",
+    alt: "Chef in a black apron whisking at a restaurant stove",
     palette: ["#ADB98C", "#4A5C2F", "#232B14"],
+    focus: "50% 45%",
   },
   {
     name: "Duvet Covers",
     tagline: "Cozy, Durable, Dependable",
     href: "/categories/hospitality",
-    image: "/images/products/duvet-covers.jpg",
-    alt: "White duvet cover draped across a bed",
+    image: "/images/products/duvet-covers-housekeepers.jpg",
+    alt: "Two housekeepers spreading a tan duvet cover across a hotel bed",
     palette: ["#E6D5B8", "#A08761", "#5A4229"],
+    focus: "50% 60%",
   },
   {
     // Slate rather than the natural white real bar mops come in: this is the
@@ -104,17 +109,19 @@ const PRODUCTS: Product[] = [
     name: "Bar Mops",
     tagline: "Built for the Busiest Shifts",
     href: "/categories/institutional-laundry",
-    image: "/images/products/bar-mops.jpg",
-    alt: "Rolled white cotton bar mops stacked together",
+    image: "/images/products/bar-mops-wiping.jpg",
+    alt: "Hand wiping a counter with a striped cloth",
     palette: ["#9DAEB9", "#44545F", "#1B242B"],
     span: "lg:row-span-2",
+    focus: "40% 50%",
   },
   {
     name: "Towels",
     tagline: "Absorbent Comfort, Every Time",
     href: "/categories/hospitality",
-    image: "/images/products/towels.jpg",
-    alt: "Stack of folded white towels",
+    image: "/images/products/towels-hd.jpg",
+    alt: "Housekeeper holding a stack of folded white towels",
+    focus: "50% 82%",
     palette: ["#FBF8F3", "#CFC9BE", "#968F84"],
     span: "lg:col-span-2",
   },
@@ -122,10 +129,11 @@ const PRODUCTS: Product[] = [
     name: "Other Textile & Linen",
     tagline: "More Ways We Can Help",
     href: "/health-care",
-    image: "/images/products/other-textile.jpg",
-    alt: "Close-up of plain white woven textile",
+    image: "/images/products/other-textile-linen.jpg",
+    alt: "Stack of neatly folded linens in green, cream, pink, red, mustard and navy",
     palette: ["#DEC489", "#8A6E2C", "#43350F"],
     span: "lg:col-span-4",
+    focus: "50% 52%",
   },
 ];
 
@@ -147,14 +155,17 @@ export function ProductCollection() {
               would just look busy at this size. */}
           <SplitReveal
             as="h2"
-            text="The Everyday Essentials You Can Rely On"
+            text="Supporting Teams Across Industries."
             variant="mask-lines"
             className="font-heading mt-5 text-4xl leading-[1.08] font-semibold text-balance sm:text-5xl"
           />
 
           <Reveal variant="fade-up" delay={0.15}>
-            <p className="text-muted-foreground mt-6 text-lg leading-relaxed text-pretty">
-              Built for daily use, made to outlast it: quality you&rsquo;ll notice in the details.
+            <p className="text-muted-foreground mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-pretty">
+              Souwel partners with hospitality and healthcare businesses as well as spas,
+              restaurants and commercial laundries. Backed by relationships with trusted textile
+              manufacturers, we supply the textiles they use everyday, in a way that fits how each
+              business runs.
             </p>
           </Reveal>
         </div>
@@ -205,8 +216,19 @@ export function ProductCollection() {
                   alt={product.alt}
                   fill
                   // Tiles span one to four columns of a max-w-7xl grid.
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className="object-cover object-center"
+                  // A tile as wide as the grid asks for the whole width, not a
+                  // third of it: the old fixed "33vw" made the browser fetch
+                  // a small copy and stretch it, which read as blur.
+                  sizes={
+                    product.span?.includes("col-span-4")
+                      ? "(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 1280px"
+                      : product.span?.includes("col-span-2")
+                        ? "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 640px"
+                        : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  }
+                  quality={85}
+                  className="object-cover"
+                  style={{ objectPosition: product.focus ?? "center" }}
                 />
               </div>
 
@@ -220,27 +242,9 @@ export function ProductCollection() {
                   This span is painted BEFORE the washes and the caption below
                   it, which is what keeps those out of the blend — a blend mode
                   only affects the backdrop already painted beneath it. */}
-              <span
-                aria-hidden
-                className="pointer-events-none absolute inset-0 opacity-55 mix-blend-color transition-opacity duration-500 ease-[var(--ease-out)] group-hover:opacity-25"
-                style={{
-                  backgroundImage: `linear-gradient(155deg, ${product.palette[0]}, ${product.palette[1]} 55%, ${product.palette[2]})`,
-                }}
-              />
-
-              {/* Depth wash over the whole tile, in the tile's own dark stop
-                  rather than black — black flattened the tint back out. Weak by
-                  design: the photographs are white goods, and stacked with the
-                  caption scrim below, a heavier wash crushed the bottom half of
-                  every tile until the product itself stopped being visible,
-                  which rather defeats a product grid. */}
-              <span
-                aria-hidden
-                className="pointer-events-none absolute inset-0 opacity-30"
-                style={{
-                  backgroundImage: `linear-gradient(to top, ${product.palette[2]}, transparent 62%)`,
-                }}
-              />
+              {/* No colour tint or depth wash: the photographs are people at work
+                  and keep their own colours. Only the caption scrim below stays,
+                  because the label still has to be readable on every tile. */}
 
               {/* The label carries its own scrim, sized to the label rather
                   than to the tile. A single tile-wide gradient cannot do this

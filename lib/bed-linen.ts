@@ -88,7 +88,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
   /* ── Flat Sheets — seven rows ────────────────────────────────────────── */
   {
     slug: "flat-sheet-t200-solid-55-45",
-    name: "Flat Sheet — T200 Solid, 55% Cotton / 45% Polyester",
+    name: "Flat Sheet T200 Solid, 55% Cotton / 45% Polyester",
     family: "flat-sheets",
     familyLabel: "Flat Sheets",
     threadCount: "T200",
@@ -105,7 +105,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
   },
   {
     slug: "flat-sheet-t250-solid-55-45",
-    name: "Flat Sheet — T250 Solid, 55% Cotton / 45% Polyester",
+    name: "Flat Sheet T250 Solid, 55% Cotton / 45% Polyester",
     family: "flat-sheets",
     familyLabel: "Flat Sheets",
     threadCount: "T250",
@@ -122,7 +122,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
   },
   {
     slug: "flat-sheet-t200-solid-60-40",
-    name: "Flat Sheet — T200 Solid, 60% Cotton / 40% Polyester",
+    name: "Flat Sheet T200 Solid, 60% Cotton / 40% Polyester",
     family: "flat-sheets",
     familyLabel: "Flat Sheets",
     threadCount: "T200",
@@ -139,7 +139,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
   },
   {
     slug: "flat-sheet-t250-solid-60-40",
-    name: "Flat Sheet — T250 Solid, 60% Cotton / 40% Polyester",
+    name: "Flat Sheet T250 Solid, 60% Cotton / 40% Polyester",
     family: "flat-sheets",
     familyLabel: "Flat Sheets",
     threadCount: "T250",
@@ -158,7 +158,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
     // The one row on the sheet that is not a cotton/polyester ratio — its
     // blend cell spells the fibres out. Twin is blank for this row.
     slug: "flat-sheet-t210-poly-modal",
-    name: "Flat Sheet — T210 Solid, 52% Polyester / 48% Modal",
+    name: "Flat Sheet T210 Solid, 52% Polyester / 48% Modal",
     family: "flat-sheets",
     familyLabel: "Flat Sheets",
     threadCount: "T210",
@@ -177,7 +177,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
     // with no closing inch mark; the client confirmed that is a typo in the
     // sheet and that the size is 114"X125", so it is written that way here.
     slug: "flat-sheet-t300-solid-60-40",
-    name: "Flat Sheet — T300 Solid, 60% Cotton / 40% Polyester",
+    name: "Flat Sheet T300 Solid, 60% Cotton / 40% Polyester",
     family: "flat-sheets",
     familyLabel: "Flat Sheets",
     threadCount: "T300",
@@ -193,7 +193,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
   },
   {
     slug: "flat-sheet-t300-satin-stripes",
-    name: "Flat Sheet — T300 Satin Stripes, 60% Cotton / 40% Polyester",
+    name: "Flat Sheet T300 Satin Stripes, 60% Cotton / 40% Polyester",
     family: "flat-sheets",
     familyLabel: "Flat Sheets",
     threadCount: "T300",
@@ -210,7 +210,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
   /* ── Fitted Sheets — three rows ──────────────────────────────────────── */
   {
     slug: "fitted-sheet-t200-55-45",
-    name: "Fitted Sheet — T200 Plain, 55% Cotton / 45% Polyester",
+    name: "Fitted Sheet T200 Plain, 55% Cotton / 45% Polyester",
     family: "fitted-sheets",
     familyLabel: "Fitted Sheets",
     threadCount: "T200",
@@ -227,7 +227,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
   },
   {
     slug: "fitted-sheet-t200-60-40",
-    name: "Fitted Sheet — T200 Plain, 60% Cotton / 40% Polyester",
+    name: "Fitted Sheet T200 Plain, 60% Cotton / 40% Polyester",
     family: "fitted-sheets",
     familyLabel: "Fitted Sheets",
     threadCount: "T200",
@@ -244,7 +244,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
   },
   {
     slug: "fitted-sheet-t300-55-45",
-    name: "Fitted Sheet — T300 Plain, 55% Cotton / 45% Polyester",
+    name: "Fitted Sheet T300 Plain, 55% Cotton / 45% Polyester",
     family: "fitted-sheets",
     familyLabel: "Fitted Sheets",
     threadCount: "T300",
@@ -264,7 +264,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
     // 42"X36" is printed once across Twin, Full and Queen with a single code:
     // one pillow case that suits all three beds, not three products.
     slug: "pillow-case-t200-percale-55-45",
-    name: "Pillow Case — T200 Plain Percale, 55% Cotton / 45% Polyester",
+    name: "Pillow Case T200 Plain Percale, 55% Cotton / 45% Polyester",
     family: "pillow-case",
     familyLabel: "Pillow Case",
     threadCount: "T200",
@@ -279,7 +279,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
   },
   {
     slug: "pillow-case-t250-percale-60-40",
-    name: "Pillow Case — T250 Plain Percale, 60% Cotton / 40% Polyester",
+    name: "Pillow Case T250 Plain Percale, 60% Cotton / 40% Polyester",
     family: "pillow-case",
     familyLabel: "Pillow Case",
     threadCount: "T250",
@@ -296,7 +296,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
     // Here the merge covers Twin and Full only — Queen steps up to its own
     // 42"X40" with its own code.
     slug: "pillow-case-t300-plain-60-40",
-    name: "Pillow Case — T300 Plain, 60% Cotton / 40% Polyester",
+    name: "Pillow Case T300 Plain, 60% Cotton / 40% Polyester",
     family: "pillow-case",
     familyLabel: "Pillow Case",
     threadCount: "T300",
@@ -312,7 +312,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
   },
   {
     slug: "pillow-case-t300-satin-stripes",
-    name: "Pillow Case — T300 Satin Stripes, 60% Cotton / 40% Polyester",
+    name: "Pillow Case T300 Satin Stripes, 60% Cotton / 40% Polyester",
     family: "pillow-case",
     familyLabel: "Pillow Case",
     threadCount: "T300",
@@ -329,7 +329,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
   /* ── Duvet Cover — three rows ────────────────────────────────────────── */
   {
     slug: "duvet-cover-t200-plain",
-    name: "Duvet Cover — T200 Plain, 55% Cotton / 40% Polyester",
+    name: "Duvet Cover T200 Plain, 55% Cotton / 40% Polyester",
     family: "duvet-cover",
     familyLabel: "Duvet Cover",
     threadCount: "T200",
@@ -345,7 +345,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
   },
   {
     slug: "duvet-cover-t300-plain",
-    name: "Duvet Cover — T300 Plain, 60% Cotton / 40% Polyester",
+    name: "Duvet Cover T300 Plain, 60% Cotton / 40% Polyester",
     family: "duvet-cover",
     familyLabel: "Duvet Cover",
     threadCount: "T300",
@@ -360,7 +360,7 @@ export const BED_LINEN_PRODUCTS: BedLinenProduct[] = [
   },
   {
     slug: "duvet-cover-t300-satin-stripes",
-    name: "Duvet Cover — T300 Satin Stripes, 60% Cotton / 40% Polyester",
+    name: "Duvet Cover T300 Satin Stripes, 60% Cotton / 40% Polyester",
     family: "duvet-cover",
     familyLabel: "Duvet Cover",
     threadCount: "T300",

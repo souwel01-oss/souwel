@@ -38,7 +38,7 @@ const contactSchema = z.object({
   message: z
     .string()
     .trim()
-    .min(10, "Please tell us a little more — ten characters at least.")
+    .min(10, "Please tell us a little more, ten characters at least.")
     .max(4000),
   /**
    * Honeypot. A real person never sees this field, so anything in it came from
@@ -71,7 +71,7 @@ export async function submitContactMessage(input: unknown): Promise<ContactResul
       })
     : null;
 
-  const body = topic ? `Enquiry — ${topic}\n\n${message}` : message;
+  const body = topic ? `Enquiry: ${topic}\n\n${message}` : message;
 
   for (let attempt = 0; attempt < 5; attempt += 1) {
     const reference = buildReference();
@@ -99,7 +99,7 @@ export async function submitContactMessage(input: unknown): Promise<ContactResul
               customerProfileId: profile.id,
               actorId: sessionUser?.id ?? null,
               action: "QUOTE_REQUESTED",
-              description: `Contact enquiry ${reference}${topic ? ` — ${topic}` : ""}.`,
+              description: `Contact enquiry ${reference}${topic ? `, ${topic}` : ""}.`,
             },
           });
         }

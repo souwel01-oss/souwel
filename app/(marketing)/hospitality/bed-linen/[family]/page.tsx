@@ -47,15 +47,15 @@ export async function generateMetadata({
   if (members.length === 1) {
     const product = members[0];
     return {
-      title: `${product.familyLabel} — Bed Linen`,
+      title: `${product.familyLabel} | Bed Linen`,
       description: `${product.name}, supplied in ${product.lines.length} sizes. Specification and stock codes from our hospitality sheet.`,
       alternates: { canonical: `/hospitality/bed-linen/${family}` },
     };
   }
 
   return {
-    title: `${members[0].familyLabel} — Bed Linen`,
-    description: `${members.length} ${members[0].familyLabel.toLowerCase()} builds from our hospitality sheet — thread count, blend, hem and finished size for each.`,
+    title: `${members[0].familyLabel} | Bed Linen`,
+    description: `${members.length} ${members[0].familyLabel.toLowerCase()} builds from our hospitality sheet, thread count, blend, hem and finished size for each.`,
     alternates: { canonical: `/hospitality/bed-linen/${family}` },
   };
 }

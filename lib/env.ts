@@ -60,7 +60,7 @@ export const authEnv = slice(
       .string()
       .min(
         32,
-        "BETTER_AUTH_SECRET must be at least 32 chars — generate with: openssl rand -base64 32"
+        "BETTER_AUTH_SECRET must be at least 32 chars, generate with: openssl rand -base64 32"
       ),
     BETTER_AUTH_URL: z.string().url("BETTER_AUTH_URL must be a valid URL"),
   })

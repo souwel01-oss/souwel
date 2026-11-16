@@ -4,9 +4,9 @@ import { getHospitalityGroup } from "@/lib/hospitality";
 import { HospitalityGroupListing } from "@/components/hospitality/HospitalityGroupListing";
 
 export const metadata: Metadata = {
-  title: "Spa Salon — Hospitality",
+  title: "Spa Salon | Hospitality",
   description:
-    "Towelling for the wet areas and the salon floor — salon towels, bath sheets, hair wash and dye towels and spa sheets, with stock codes and colours for each.",
+    "Towelling for the wet areas and the salon floor, salon towels, bath sheets, hair wash and dye towels and spa sheets, with stock codes and colours for each.",
   alternates: { canonical: "/hospitality/spa-salon" },
 };
 

@@ -56,7 +56,7 @@ export function UserDrawer({
 
       <DrawerSection
         title="Company"
-        empty="No company profile — this account has not completed registration details."
+        empty="No company profile, this account has not completed registration details."
       >
         {profile ? (
           <dl className="border-border bg-card grid gap-2 rounded-xl border p-4 text-[13px]">
@@ -162,7 +162,7 @@ function Row({ label, value }: { label: string; value: string | null }) {
   return (
     <div className="flex gap-3">
       <dt className="text-muted-foreground w-24 shrink-0">{label}</dt>
-      <dd className="text-foreground min-w-0 flex-1">{value || "—"}</dd>
+      <dd className="text-foreground min-w-0 flex-1">{value || "-"}</dd>
     </div>
   );
 }

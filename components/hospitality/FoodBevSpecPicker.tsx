@@ -198,7 +198,7 @@ export function FoodBevSpecPicker({
       </p>
 
       <p className="text-muted-foreground mt-2 text-[12.5px] leading-relaxed">
-        Swatches are indicative only — shades are matched from a physical sample when we quote.
+        Swatches are indicative only, shades are matched from a physical sample when we quote.
       </p>
 
       {/* ── Down to the table ────────────────────────────────────────── */}

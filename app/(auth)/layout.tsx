@@ -69,7 +69,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
           <span aria-hidden className="bg-accent-gold mb-7 block h-px w-16" />
           <p className="font-heading text-ivory text-[2.1rem] leading-[1.2]">{SITE.tagline}</p>
           <p className="text-ivory/65 mt-5 text-[15px] leading-relaxed">
-            Manage your quotations, orders and documents in one place — and keep every
+            Manage your quotations, orders and documents in one place, and keep every
             specification you have ever approved on record.
           </p>
 

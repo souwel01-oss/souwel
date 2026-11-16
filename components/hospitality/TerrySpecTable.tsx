@@ -225,7 +225,7 @@ function SpecTableRow({
         {terryWeightLabel(row)}
       </td>
       <td className="text-foreground/80 px-5 py-3.5 whitespace-nowrap">
-        {row.dozenPerCase ? `${row.dozenPerCase} dz` : "—"}
+        {row.dozenPerCase ? `${row.dozenPerCase} dz` : "-"}
       </td>
       <td className="px-5 py-3.5">
         <input

@@ -86,7 +86,7 @@ export const auth = betterAuth({
       await sendAuthEmail({
         to: user.email,
         subject: "Reset your Souwel password",
-        body: "We received a request to reset the password on your Souwel account. This link expires in one hour. If you did not ask for this, you can ignore this message — your password will not change.",
+        body: "We received a request to reset the password on your Souwel account. This link expires in one hour. If you did not ask for this, you can ignore this message, your password will not change.",
         action: "Reset password",
         url,
       });

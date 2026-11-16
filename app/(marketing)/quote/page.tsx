@@ -90,7 +90,7 @@ function readTerryRequest(params: { terry?: string; lines?: string }): RangeRequ
 
   const body = lines.map(
     (l) =>
-      `- ${l.name} ${l.dimensions} (${l.sku}) — qty ${caseQuantityLabel(
+      `- ${l.name} ${l.dimensions} (${l.sku}), qty ${caseQuantityLabel(
         l.quantity,
         terryCaseStep(l),
         "dz"
@@ -101,7 +101,7 @@ function readTerryRequest(params: { terry?: string; lines?: string }): RangeRequ
   // size in the subject line would run past the 160 characters the enquiry
   // field allows the moment a buyer lists four of them.
   const title = `${product.name} (${product.blend})`;
-  const name = `${title} — ${lines.length} ${lines.length === 1 ? "line" : "lines"}`;
+  const name = `${title}, ${lines.length} ${lines.length === 1 ? "line" : "lines"}`;
 
   return {
     id: quoteListId("terry", product.slug),
@@ -130,7 +130,7 @@ function readBedLinenRequest(params: { bed?: string; lines?: string }): RangeReq
 
   const body = lines.map(
     (l) =>
-      `- ${bedSizeLabel(l)} ${l.dimensions} (${l.sku}) — qty ${caseQuantityLabel(
+      `- ${bedSizeLabel(l)} ${l.dimensions} (${l.sku}), qty ${caseQuantityLabel(
         l.quantity,
         product.pcsPerCase ?? 1,
         "pcs"
@@ -145,7 +145,7 @@ function readBedLinenRequest(params: { bed?: string; lines?: string }): RangeReq
     product.pcsPerCase ? `Pcs/case: ${product.pcsPerCase}` : null,
   ].filter((v): v is string => Boolean(v));
 
-  const name = `${product.name} — ${lines.length} ${lines.length === 1 ? "size" : "sizes"}`;
+  const name = `${product.name}, ${lines.length} ${lines.length === 1 ? "size" : "sizes"}`;
 
   return {
     id: quoteListId("bed", product.slug),
@@ -169,7 +169,7 @@ function readSpaSalonRequest(params: { spa?: string; lines?: string }): RangeReq
   if (lines.length === 0) return null;
 
   const body = lines.map(
-    (l) => `- ${l.colour} (${l.sku}) — qty ${l.quantity.toLocaleString("en-US")} pcs`
+    (l) => `- ${l.colour} (${l.sku}), qty ${l.quantity.toLocaleString("en-US")} pcs`
   );
 
   const facts = [
@@ -179,7 +179,7 @@ function readSpaSalonRequest(params: { spa?: string; lines?: string }): RangeReq
     `Pack: ${product.pack} pcs`,
   ].filter((v): v is string => Boolean(v));
 
-  const name = `${product.name} — ${lines.length} ${lines.length === 1 ? "colour" : "colours"}`;
+  const name = `${product.name}, ${lines.length} ${lines.length === 1 ? "colour" : "colours"}`;
 
   return {
     id: quoteListId("spa", product.slug),
@@ -205,7 +205,7 @@ function readHealthCareRequest(params: { hcp?: string; lines?: string }): RangeR
 
   const unit = healthCareUnit(product);
   const body = lines.map(
-    (l) => `- ${l.label} (${l.sku}) — qty ${l.quantity.toLocaleString("en-US")} ${unit}`
+    (l) => `- ${l.label} (${l.sku}), qty ${l.quantity.toLocaleString("en-US")} ${unit}`
   );
 
   const facts = [
@@ -214,7 +214,7 @@ function readHealthCareRequest(params: { hcp?: string; lines?: string }): RangeR
     product.packing ? `Packing: ${product.packing}` : null,
   ].filter((v): v is string => Boolean(v));
 
-  const name = `${product.name} — ${lines.length} ${lines.length === 1 ? "line" : "lines"}`;
+  const name = `${product.name}, ${lines.length} ${lines.length === 1 ? "line" : "lines"}`;
 
   return {
     id: quoteListId("hcp", product.slug),
@@ -240,7 +240,7 @@ function readFbRequest(params: { fb?: string; lines?: string }): RangeRequest | 
   const manySizes = product.sizes.length > 1;
   const body = lines.map(
     (l) =>
-      `- ${l.colour}${manySizes ? ` ${l.size}` : ""} (${l.sku}) — qty ${caseQuantityLabel(
+      `- ${l.colour}${manySizes ? ` ${l.size}` : ""} (${l.sku}), qty ${caseQuantityLabel(
         l.quantity,
         fbCaseStep(product, l.size),
         fbUnit(product)
@@ -255,7 +255,7 @@ function readFbRequest(params: { fb?: string; lines?: string }): RangeRequest | 
     manySizes ? null : (product.sizes[0].packing ? `Packing: ${product.sizes[0].packing}` : null),
   ].filter((v): v is string => Boolean(v));
 
-  const name = `${product.name} — ${lines.length} ${lines.length === 1 ? "line" : "lines"}`;
+  const name = `${product.name}, ${lines.length} ${lines.length === 1 ? "line" : "lines"}`;
 
   return {
     id: quoteListId("fb", product.slug),

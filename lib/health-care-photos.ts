@@ -55,6 +55,19 @@ const HYPERBARIC: Shot[] = [
   { src: `${DIR}/hyperbaric/folded.jpg`, alt: "Hyperbaric blanket folded flat" },
 ];
 
+const HYPERBARIC_TOWEL: Shot[] = [
+  { src: `${DIR}/hyperbaric/towel.jpg`, alt: "Folded white towel marked “Hyperbaric Use Only”" },
+];
+const HYPERBARIC_SHEET: Shot[] = [
+  { src: `${DIR}/hyperbaric/sheet.jpg`, alt: "Folded white sheet printed “Hyperbaric Use Only”" },
+];
+const HYPERBARIC_PILLOW_CASE: Shot[] = [
+  {
+    src: `${DIR}/hyperbaric/pillow-case.jpg`,
+    alt: "White pillow case printed “Hyperbaric Use Only”",
+  },
+];
+
 const RECEIVING_BLANKET: Shot[] = [
   {
     src: `${DIR}/receiving-blanket/woven-stripe.jpg`,
@@ -124,6 +137,10 @@ const CHEVRON: Shot[] = [
 
 const SPECTRUM: Shot[] = [
   {
+    src: `${DIR}/spread-blanket/spectrum-new.jpg`,
+    alt: "Rolled and folded grey spectrum spread blanket with a square pattern",
+  },
+  {
     src: `${DIR}/spread-blanket/spectrum-cappuccino.jpg`,
     alt: "Folded cappuccino spectrum spread blanket",
     colour: "Cappuccino beige",
@@ -150,6 +167,10 @@ const SPECTRUM_LINKS: Shot[] = [
 
 const SERPENTINE: Shot[] = [
   {
+    src: `${DIR}/spread-blanket/septerine-new.jpg`,
+    alt: "Rolled and folded white septerine spread blanket",
+  },
+  {
     src: `${DIR}/spread-blanket/serpentine.jpg`,
     alt: "Folded white serpentine blanket",
     colour: "White",
@@ -162,6 +183,10 @@ const SERPENTINE: Shot[] = [
 ];
 
 const HERRINGBONE: Shot[] = [
+  {
+    src: `${DIR}/spread-blanket/herringbone-new.jpg`,
+    alt: "Close-up of white herringbone spread blanket weave",
+  },
   {
     src: `${DIR}/spread-blanket/herringbone-beige.jpg`,
     alt: "Folded beige herringbone blanket",
@@ -246,8 +271,8 @@ export const LINE_PHOTOS: Record<string, Shot[]> = {
     SPECTRUM[0],
     SPECTRUM_LINKS[0],
     SERPENTINE[0],
-    HERRINGBONE[1],
-    SPECTRUM[1],
+    HERRINGBONE[2],
+    SPECTRUM[2],
   ],
   "receiving-blanket": RECEIVING_BLANKET,
   "absorbent-towel": ABSORBENT_TOWEL,
@@ -349,7 +374,7 @@ export const HEALTH_CARE_SHEET_PHOTOS: Record<string, Shot[]> = {
   // Spread blankets
   "herringbone-spread-blanket": HERRINGBONE,
   "septerine-spread-blanket": SERPENTINE,
-  "spectrum-spread-blanket": [SPECTRUM[0]],
+  "spectrum-spread-blanket": [SPECTRUM[0], SPECTRUM[1]],
   "spectrum-spread-blanket-links": SPECTRUM_LINKS,
   "chevron-spread-blanket": CHEVRON,
   "chevron-spread-blanket-polyester": CHEVRON,
@@ -381,10 +406,10 @@ export const HEALTH_CARE_SHEET_PHOTOS: Record<string, Shot[]> = {
 
   // Hyperbaric: only the blanket is photographed
   "hyperbaric-flannel-blanket": HYPERBARIC,
-  "hyperbaric-towel": STAND_INS,
-  "hyperbaric-sheet-t180": STAND_INS,
-  "hyperbaric-sheet-180": STAND_INS,
-  "hyperbaric-pillow-case": STAND_INS,
+  "hyperbaric-towel": HYPERBARIC_TOWEL,
+  "hyperbaric-sheet-t180": HYPERBARIC_SHEET,
+  "hyperbaric-sheet-180": HYPERBARIC_SHEET,
+  "hyperbaric-pillow-case": HYPERBARIC_PILLOW_CASE,
 
   // Baby receiving blankets
   "printed-baby-blanket": [RECEIVING_BLANKET[3]],

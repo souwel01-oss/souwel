@@ -4,7 +4,7 @@ import { getHospitalityGroup } from "@/lib/hospitality";
 import { HospitalityGroupListing } from "@/components/hospitality/HospitalityGroupListing";
 
 export const metadata: Metadata = {
-  title: "Bed Linen — Hospitality",
+  title: "Bed Linen | Hospitality",
   description:
     "Flat sheets, fitted sheets, pillow cases, duvet covers, mattress protectors and pillow protectors, specified for a commercial laundry cycle.",
   alternates: { canonical: "/hospitality/bed-linen" },

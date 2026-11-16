@@ -161,7 +161,7 @@ export function QuoteReplyForm({
                     id={`price-${item.id}`}
                     inputMode="decimal"
                     autoComplete="off"
-                    placeholder="—"
+                    placeholder="-"
                     value={prices[item.id] ?? ""}
                     onChange={(e) => setPrices((prev) => ({ ...prev, [item.id]: e.target.value }))}
                     className={cn(
@@ -172,7 +172,7 @@ export function QuoteReplyForm({
                 </td>
                 <td className="text-foreground px-3 py-2 text-right font-semibold tabular-nums">
                   {totals[index] === null ? (
-                    <span className="text-muted-foreground font-normal">—</span>
+                    <span className="text-muted-foreground font-normal">-</span>
                   ) : (
                     money.format(totals[index]!)
                   )}
@@ -223,7 +223,7 @@ export function QuoteReplyForm({
         <p className="text-muted-foreground text-[12px]">
           {hasAccount
             ? "The customer reads this word for word in their portal. It is not an internal note."
-            : "Saved on the record. Send it to them yourself — they have no account."}
+            : "Saved on the record. Send it to them yourself, they have no account."}
         </p>
       </div>
 

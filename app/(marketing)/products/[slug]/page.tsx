@@ -34,7 +34,7 @@ export async function generateMetadata({
     title: product.name,
     description: product.shortDescription,
     openGraph: {
-      title: `${product.name} — Souwel`,
+      title: `${product.name} | Souwel`,
       description: product.shortDescription,
       images: [{ url: product.heroImageUrl }],
     },

@@ -68,7 +68,7 @@ export async function generateMetadata({
   const sheet = getSheetLine(group, item);
   if (sheet) {
     return {
-      title: `${sheet.name} — ${getHospitalityGroup(group)?.title ?? "Hospitality"}`,
+      title: `${sheet.name} | ${getHospitalityGroup(group)?.title ?? "Hospitality"}`,
       description: sheet.description,
       alternates: { canonical: sheet.base },
     };
@@ -77,7 +77,7 @@ export async function generateMetadata({
   if (!line) return { title: "Not found" };
 
   return {
-    title: `${line.item.name} — ${line.group.title}`,
+    title: `${line.item.name} | ${line.group.title}`,
     description: introFor(line.item),
     alternates: { canonical: hospitalityItemHref(line.group, line.item) },
   };

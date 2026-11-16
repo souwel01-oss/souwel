@@ -80,7 +80,7 @@ export function HospitalityGroupListing({ group }: { group: HospitalityGroup }) 
           </div>
 
           <p className="text-muted-foreground border-border mt-12 border-t pt-6 text-[13px] leading-relaxed">
-            Colour swatches are indicative only — shades are matched from a physical sample when we
+            Colour swatches are indicative only, shades are matched from a physical sample when we
             quote.
             {specified < products.length ? (
               <>

@@ -56,7 +56,7 @@ export function BedLinenSpecTable({
           </caption>
           <thead>
             <tr className="border-premium/20 border-b">
-              {["Size", "Dimensions", "SKU", "Quantity", ""].map((h, i) => (
+              {["Size", "Dimensions", "SKU", ...(casePack ? ["Per case"] : []), "Quantity", ""].map((h, i) => (
                 <th
                   key={h || i}
                   scope="col"
@@ -206,6 +206,9 @@ function SpecTableRow({
       </th>
       <td className="text-foreground/80 px-5 py-3.5">{row.dimensions}</td>
       <td className="text-foreground/80 px-5 py-3.5 font-mono text-[12.5px]">{row.sku}</td>
+      {casePack ? (
+        <td className="text-foreground/80 px-5 py-3.5 whitespace-nowrap">{casePack} pcs</td>
+      ) : null}
       <td className="px-5 py-3.5">
         <input
           type="number"

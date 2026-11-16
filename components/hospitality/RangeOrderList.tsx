@@ -161,7 +161,7 @@ export function RangeListScopeNote() {
   return (
     <p className="text-muted-foreground mt-2 text-[13px] leading-relaxed">
       That sends this product on its own. Your list also holds {otherProducts} other{" "}
-      {otherProducts === 1 ? "product" : "products"} —{" "}
+      {otherProducts === 1 ? "product" : "products"},{" "}
       <button
         type="button"
         onClick={(e) => openList(e.currentTarget)}

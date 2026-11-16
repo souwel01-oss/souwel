@@ -25,9 +25,9 @@ export function LeadDrawer({ detail }: { detail: LeadDetail }) {
   const isGuest = profile === null;
 
   const contact = {
-    name: profile?.contactName ?? detail.guestName ?? "—",
-    company: profile?.companyName ?? detail.guestCompany ?? "—",
-    email: profile?.user?.email ?? detail.guestEmail ?? "—",
+    name: profile?.contactName ?? detail.guestName ?? "-",
+    company: profile?.companyName ?? detail.guestCompany ?? "-",
+    email: profile?.user?.email ?? detail.guestEmail ?? "-",
     phone: profile?.phone ?? detail.guestPhone ?? null,
   };
 
@@ -79,7 +79,7 @@ export function LeadDrawer({ detail }: { detail: LeadDetail }) {
                 // Said plainly. A guest lead has no account, and sales needs to
                 // know that following up means email rather than the portal.
                 <span className="text-muted-foreground">
-                  No account — submitted without registering
+                  No account, submitted without registering
                 </span>
               )}
             </dd>
@@ -131,7 +131,7 @@ export function LeadDrawer({ detail }: { detail: LeadDetail }) {
                     </td>
                     {priced ? (
                       <td className="text-foreground px-3 py-2.5 text-right font-semibold tabular-nums">
-                        {item.lineTotal ?? "—"}
+                        {item.lineTotal ?? "-"}
                       </td>
                     ) : null}
                   </tr>
@@ -237,7 +237,7 @@ function Row({
   return (
     <div className="flex gap-3">
       <dt className="text-muted-foreground w-24 shrink-0">{label}</dt>
-      <dd className="text-foreground min-w-0 flex-1 break-words">{value || "—"}</dd>
+      <dd className="text-foreground min-w-0 flex-1 break-words">{value || "-"}</dd>
     </div>
   );
 }

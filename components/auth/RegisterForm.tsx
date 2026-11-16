@@ -133,7 +133,7 @@ export function RegisterForm({
             setting up your account.
           </FormAlert>
           <p className="text-muted-foreground text-[13px] leading-relaxed">
-            The link is valid for one hour. If it does not arrive, check your spam folder — or{" "}
+            The link is valid for one hour. If it does not arrive, check your spam folder, or{" "}
             <Link href="/login" className="auth-link">
               try signing in
             </Link>{" "}

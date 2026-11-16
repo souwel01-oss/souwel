@@ -136,7 +136,7 @@ function logUnsentEmail({
   const banner = [
     "",
     "─".repeat(72),
-    `  EMAIL NOT SENT — no transport configured (${action})`,
+    `  EMAIL NOT SENT, no transport configured (${action})`,
     `  to:      ${to}`,
     `  subject: ${subject}`,
     `  link:    ${url}`,

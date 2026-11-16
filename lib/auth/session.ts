@@ -63,7 +63,7 @@ export const getSessionUser = cache(async (): Promise<SessionUser | null> => {
      * failures — an unreachable session store — to the fail-closed path below.
      */
     unstable_rethrow(error);
-    console.error("[auth] session lookup failed — treating request as signed out:", error);
+    console.error("[auth] session lookup failed, treating request as signed out:", error);
     return null;
   }
 });

@@ -51,7 +51,7 @@ export const QUOTE_LIST_MAX_QUANTITY = 1_000_000;
 /** Seven digits, the same bound the range pages put on a quantity box. */
 export const QUOTE_LIST_MAX_LINE_QUANTITY = 9_999_999;
 
-export const QUOTE_LIST_FULL_MESSAGE = `Your list is full. One request carries up to ${QUOTE_LIST_MAX_ITEMS} products — send this one, then start another.`;
+export const QUOTE_LIST_FULL_MESSAGE = `Your list is full. One request carries up to ${QUOTE_LIST_MAX_ITEMS} products, send this one, then start another.`;
 
 export type QuoteListLine = {
   /** The client's own stock code — the line's identity. */

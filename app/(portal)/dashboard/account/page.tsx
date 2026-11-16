@@ -41,7 +41,7 @@ export default async function AccountPage() {
         {loadFailed ? (
           <div className="px-5 py-5 sm:px-6">
             <FormAlert kind="error">
-              We could not load your saved details right now. Reload the page in a moment — nothing
+              We could not load your saved details right now. Reload the page in a moment, nothing
               has been lost.
             </FormAlert>
           </div>

@@ -46,15 +46,15 @@ export async function generateMetadata({
   if (members.length === 1) {
     const p = members[0];
     return {
-      title: `${label} — Food & Beverage`,
+      title: `${label} | Food & Beverage`,
       description: `${p.name} in ${p.blend}, ${p.sizes.length === 1 ? p.sizes[0].size : `${p.sizes.length} sizes`} and ${p.colours.length} ${p.colours.length === 1 ? "colour" : "colours"}, with stock codes from our Food & Beverage sheet.`,
       alternates: { canonical: `${FB_BASE}/${family}` },
     };
   }
 
   return {
-    title: `${label} — Food & Beverage`,
-    description: `${members.length} ${label.toLowerCase()} builds from our Food & Beverage sheet — blend, weight, packing and a stock code per colour.`,
+    title: `${label} | Food & Beverage`,
+    description: `${members.length} ${label.toLowerCase()} builds from our Food & Beverage sheet, blend, weight, packing and a stock code per colour.`,
     alternates: { canonical: `${FB_BASE}/${family}` },
   };
 }

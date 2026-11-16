@@ -174,6 +174,7 @@ export function SheetProductDetail({
                 noun={noun}
                 unit={unit}
                 quoteParam="hcp"
+                facts={product.facts}
                 rangeHref={rangeHref}
               />
             </div>

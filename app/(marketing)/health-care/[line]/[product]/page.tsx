@@ -36,7 +36,7 @@ export async function generateMetadata({
   if (!category || !product) return { title: "Not found" };
 
   return {
-    title: `${product.name} — ${category.name}`,
+    title: `${product.name} | ${category.name}`,
     description: `${product.name}${product.blend ? `, ${product.blend}` : ""}, with stock codes${
       product.packing ? ` and ${product.packing.toLowerCase()} packing` : ""
     }.`,

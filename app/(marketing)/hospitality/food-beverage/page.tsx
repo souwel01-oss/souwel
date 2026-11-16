@@ -4,9 +4,9 @@ import { getHospitalityGroup } from "@/lib/hospitality";
 import { HospitalityGroupListing } from "@/components/hospitality/HospitalityGroupListing";
 
 export const metadata: Metadata = {
-  title: "Food & Beverage — Hospitality",
+  title: "Food & Beverage | Hospitality",
   description:
-    "Bar mops, kitchen towels, flour sacks, glass towels, bistro and momie napkins, aprons, spun polyester napkins and table cloths — with stock codes, sizes and colours for each.",
+    "Bar mops, kitchen towels, flour sacks, glass towels, bistro and momie napkins, aprons, spun polyester napkins and table cloths, with stock codes, sizes and colours for each.",
   alternates: { canonical: "/hospitality/food-beverage" },
 };
 

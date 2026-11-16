@@ -113,7 +113,7 @@ export const FB_PRODUCTS: FbProduct[] = [
   /* ── Bar Mop — three builds ──────────────────────────────────────────── */
   {
     slug: "bar-mop-full-terry-cotton",
-    name: "Bar Mop — Full Terry, 100% Cotton",
+    name: "Bar Mop Full Terry, 100% Cotton",
     family: "bar-mop",
     familyLabel: "Bar Mop",
     description: "Full Terry",
@@ -133,7 +133,7 @@ export const FB_PRODUCTS: FbProduct[] = [
   },
   {
     slug: "bar-mop-full-terry-6040",
-    name: "Bar Mop — Full Terry, 60% Cotton / 40% Polyester",
+    name: "Bar Mop Full Terry, 60% Cotton / 40% Polyester",
     family: "bar-mop",
     familyLabel: "Bar Mop",
     description: "Full Terry",
@@ -153,7 +153,7 @@ export const FB_PRODUCTS: FbProduct[] = [
     // The sheet writes this row's item as "BARMOP", one word, where the six
     // rows above it read "BAR MOP". Same product family either way.
     slug: "bar-mop-ribbed",
-    name: "Bar Mop — Ribbed",
+    name: "Bar Mop Ribbed",
     family: "bar-mop",
     familyLabel: "Bar Mop",
     description: "Ribbed",
@@ -168,7 +168,7 @@ export const FB_PRODUCTS: FbProduct[] = [
   /* ── Kitchen Towel ───────────────────────────────────────────────────── */
   {
     slug: "kitchen-towel-herringbone",
-    name: "Kitchen Towel — Herringbone",
+    name: "Kitchen Towel Herringbone",
     family: "kitchen-towel",
     familyLabel: "Kitchen Towel",
     description: "Herringbone",
@@ -254,7 +254,7 @@ export const FB_PRODUCTS: FbProduct[] = [
   /* ── Aprons — two builds, each a size-by-colour grid ─────────────────── */
   {
     slug: "aprons-bib-tubular-ties",
-    name: "Aprons — Bib Aprons with Tubular Ties",
+    name: "Aprons Bib Aprons with Tubular Ties",
     family: "aprons",
     familyLabel: "Aprons",
     description: "Bib Aprons with Tubular Ties",
@@ -307,7 +307,7 @@ export const FB_PRODUCTS: FbProduct[] = [
     // in PEN, and a code is an identifier rather than a word. This build is
     // given in white and black only — the other five colours are blank.
     slug: "aprons-bib-tubular-ties-pencil-pocket",
-    name: "Aprons — Bib Aprons with Tubular Ties with Pencil Pocket",
+    name: "Aprons Bib Aprons with Tubular Ties with Pencil Pocket",
     family: "aprons",
     familyLabel: "Aprons",
     description: "Bib Aprons with Tubular Ties with Pencil Pocket",
@@ -357,7 +357,7 @@ export const FB_PRODUCTS: FbProduct[] = [
   /* ── Table Cloth — eight sizes by seven colours ──────────────────────── */
   {
     slug: "table-cloth-spun-polyester",
-    name: "Table Cloth — Spun Polyester",
+    name: "Table Cloth Spun Polyester",
     family: "table-cloth",
     familyLabel: "Table Cloth",
     description: "Spun Polyester",

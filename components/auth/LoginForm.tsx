@@ -163,7 +163,7 @@ export function LoginForm({
             This address has not been verified yet. Check your inbox for the link we sent to{" "}
             <strong>{needsVerification}</strong>
             {resendState === "sent" ? (
-              <> — a fresh one is on its way.</>
+              <> a fresh one is on its way.</>
             ) : (
               <>
                 , or{" "}
@@ -217,7 +217,7 @@ export function LoginForm({
       {/* No link on "request a quote" — /quote is not built yet, and pointing a
           reassurance at a 404 is worse than leaving it as plain text. */}
       <p data-auth-item className="text-muted-foreground mt-7 text-xs leading-relaxed">
-        You can request a quote without an account — signing in is only needed to track it.
+        You can request a quote without an account, signing in is only needed to track it.
       </p>
     </div>
   );

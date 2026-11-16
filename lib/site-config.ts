@@ -27,7 +27,7 @@ export const SITE = {
   name: "Souwel",
   tagline: "Textile manufacturing, engineered for business",
   blurb:
-    "Souwel manufactures and distributes quality textiles for hospitality, healthcare, institutional laundry, and commercial businesses nationwide: built to last, priced fairly, and delivered with genuine care.",
+    "SOUWEL is a USA based textile distributor, partnered with trusted textile manufacturing mills, supplying hospitality, healthcare, institutional and commercial businesses nationwide with towels, linens and textiles essentials, chosen with care for people who use them.",
 } as const;
 
 export type CategoryNavItem = {
@@ -316,19 +316,19 @@ export const LIVE_ROUTES: { href: string; label: string }[] = [
   // products behind a page that only links to them client-side.
   ...HOSPITALITY_GROUPS.map((g) => ({
     href: `/hospitality/${g.slug}`,
-    label: `Hospitality — ${g.title}`,
+    label: `Hospitality | ${g.title}`,
   })),
   ...HOSPITALITY_ENQUIRY_LINES.map(({ group, item }) => ({
     href: hospitalityItemHref(group, item),
-    label: `Hospitality — ${group.title} — ${item.name}`,
+    label: `Hospitality | ${group.title} | ${item.name}`,
   })),
   ...HEALTH_CARE_LINES.map((line) => ({
     href: healthCareLineHref(line),
-    label: `Health-Care — ${line.name}`,
+    label: `Health-Care | ${line.name}`,
   })),
   ...COMMERCIAL_ITEMS.map(({ group, item }) => ({
     href: commercialItemHref(item),
-    label: `Commercial — ${group.title} — ${item.name}`,
+    label: `Commercial | ${group.title} | ${item.name}`,
   })),
   { href: "/quote", label: "Request a Quote" },
   { href: "/par-calculator", label: "Par Calculators" },

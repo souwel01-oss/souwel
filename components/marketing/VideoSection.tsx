@@ -72,7 +72,8 @@ function resolveSlots() {
  * Per half: uploading promo-1.mp4 replaces the left side and leaves this on the
  * right until promo-2.mp4 arrives.
  */
-const FALLBACK = { label: "Hospitality Textiles", videoId: "lo7n9zExxW0" };
+// The same film the hero uses as its background (see Hero.tsx).
+const FALLBACK = { label: "How cotton becomes bath towels", videoId: "rOzAV40WgMA" };
 
 export function VideoSection() {
   const uploaded = resolveSlots()[0];

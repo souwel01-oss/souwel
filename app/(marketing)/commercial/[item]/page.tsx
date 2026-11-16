@@ -29,7 +29,7 @@ export async function generateMetadata({
   if (!entry) return { title: "Not found" };
 
   return {
-    title: `${entry.item.name} — ${entry.group.title}`,
+    title: `${entry.item.name} | ${entry.group.title}`,
     description: entry.item.intro,
     alternates: { canonical: commercialItemHref(entry.item) },
   };

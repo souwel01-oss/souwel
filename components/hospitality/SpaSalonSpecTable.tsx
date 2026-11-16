@@ -33,6 +33,7 @@ export function SpaSalonSpecTable({
   unit = "pieces",
   quoteParam = "spa",
   rangeHref = SPA_SALON_BASE,
+  facts = [],
 }: {
   productSlug: string;
   pack: number;
@@ -45,7 +46,13 @@ export function SpaSalonSpecTable({
   quoteParam?: string;
   /** Where "the rest of the range" goes. */
   rangeHref?: string;
+  /** Facts the product has once for every row (Size, Weight): shown as columns. */
+  facts?: { label: string; value: string }[];
 }) {
+  // Not the one the rows already differ by: a Size column twice helps no one.
+  const factCols = facts.filter(
+    (f) => ["Size", "Weight", "Fabric weight"].includes(f.label) && f.label.toLowerCase() !== noun
+  );
   const Noun = noun.charAt(0).toUpperCase() + noun.slice(1);
   // Chosen here, not passed in: a function cannot cross from a server page.
   const encodeLines = quoteParam === "hcp" ? encodeHealthCareLines : encodeSpaSalonLines;
@@ -69,7 +76,7 @@ export function SpaSalonSpecTable({
           </caption>
           <thead>
             <tr className="border-premium/20 border-b">
-              {[Noun, "SKU", "Quantity", ""].map((h, i) => (
+              {[Noun, "SKU", ...factCols.map((f) => f.label), ...(pack > 1 ? ["Per case"] : []), "Quantity", ""].map((h, i) => (
                 <th
                   key={h || i}
                   scope="col"
@@ -86,6 +93,8 @@ export function SpaSalonSpecTable({
                 key={row.sku}
                 row={row}
                 pack={pack}
+                unit={unit}
+                factCols={factCols}
                 noun={noun}
                 listed={quantityOf(row.sku)}
                 highlighted={row.sku === selected}
@@ -196,6 +205,8 @@ export function SpaSalonSpecTable({
 function SpecTableRow({
   row,
   pack,
+  unit,
+  factCols,
   noun,
   listed,
   highlighted,
@@ -203,6 +214,8 @@ function SpecTableRow({
 }: {
   row: SpaSalonSpecRow;
   pack: number;
+  unit: string;
+  factCols: { label: string; value: string }[];
   noun: string;
   listed: number | null;
   highlighted: boolean;
@@ -242,6 +255,16 @@ function SpecTableRow({
         </span>
       </th>
       <td className="text-foreground/80 px-5 py-3.5 font-mono text-[12.5px]">{row.sku}</td>
+      {factCols.map((f) => (
+        <td key={f.label} className="text-foreground/80 px-5 py-3.5 whitespace-nowrap">
+          {f.value}
+        </td>
+      ))}
+      {pack > 1 ? (
+        <td className="text-foreground/80 px-5 py-3.5 whitespace-nowrap">
+          {pack} {unit}
+        </td>
+      ) : null}
       <td className="px-5 py-3.5">
         <input
           type="number"

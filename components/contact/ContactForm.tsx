@@ -128,7 +128,7 @@ export function ContactForm({ prefill, responseTime }: ContactFormProps) {
           name="phone"
           type="tel"
           autoComplete="tel"
-          hint="Optional — quicker for anything urgent"
+          hint="Optional, quicker for anything urgent"
           placeholder="+1 713 555 0100"
         />
       </div>

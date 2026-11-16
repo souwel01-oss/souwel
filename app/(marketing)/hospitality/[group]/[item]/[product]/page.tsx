@@ -39,7 +39,7 @@ export async function generateMetadata({
   const { line, product } = found;
 
   return {
-    title: `${product.name} — ${line.name}`,
+    title: `${product.name} | ${line.name}`,
     description: `${product.name}${product.blend ? `, ${product.blend}` : ""}, with its stock code${
       product.variants.length > 1 ? "s" : ""
     }.`,

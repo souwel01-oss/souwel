@@ -67,7 +67,7 @@ export default async function UsersPage({ searchParams }: { searchParams: Promis
       <Panel>
         <PanelHeader
           title="Users"
-          description="Everyone with an account — customers and staff."
+          description="Everyone with an account, customers and staff."
           action={<ExportButton type="users" />}
         />
 
@@ -141,7 +141,7 @@ export default async function UsersPage({ searchParams }: { searchParams: Promis
                         <span className="text-muted-foreground block text-[12px]">{u.email}</span>
                       </th>
                       <td className="text-muted-foreground px-4 py-3 text-[13px]">
-                        {u.company ?? "—"}
+                        {u.company ?? "-"}
                       </td>
                       <td className="px-4 py-3">
                         <RolePill role={u.role} />

@@ -64,7 +64,7 @@ export type VariantRow = {
 };
 
 /** A cell the supplied sheet leaves blank. Rendered as-is. */
-export const NOT_SPECIFIED = "—";
+export const NOT_SPECIFIED = "-";
 
 type AuthoredProduct = {
   slug: string;
@@ -169,7 +169,7 @@ const AUTHORED: AuthoredProduct[] = [
     uom: "DZ",
     shortDescription: "Lint-free cotton surgical towel, four-side hemmed, supplied by the dozen.",
     description:
-      "A theatre-grade cotton towel cut to 18″×33″ and hemmed on all four sides. Supplied in the four stock shades below, and in any colour to order — colour-coding by procedure or department is the usual reason buyers ask.",
+      "A theatre-grade cotton towel cut to 18″×33″ and hemmed on all four sides. Supplied in the four stock shades below, and in any colour to order, colour-coding by procedure or department is the usual reason buyers ask.",
     heroImageUrl: "/images/products/towels.jpg",
     heroImageAlt: "Stack of folded white towels",
     galleryImageUrls: [
@@ -266,7 +266,7 @@ const AUTHORED: AuthoredProduct[] = [
     shortDescription:
       "100% polyester chevron-weave blanket in four stock shades, selvage and hemmed.",
     description:
-      "A polyester chevron blanket at 70″×90″ and 3 lbs, selvage down the sides and hemmed top and bottom. Four stock shades, and any colour to order — which is what makes it work across both a ward and a guest floor.",
+      "A polyester chevron blanket at 70″×90″ and 3 lbs, selvage down the sides and hemmed top and bottom. Four stock shades, and any colour to order, which is what makes it work across both a ward and a guest floor.",
     heroImageUrl: "/images/products/duvet-covers.jpg",
     heroImageAlt: "White duvet cover draped across a bed",
     galleryImageUrls: [
@@ -477,16 +477,16 @@ const AUTHORED: AuthoredProduct[] = [
       },
       {
         colour: "Celery",
-        size: "—",
-        weight: "—",
-        blend: "—",
+        size: "-",
+        weight: "-",
+        blend: "-",
         stitching: "Selvage / hemmed top and bottom",
       },
       {
         colour: "Blue",
-        size: "—",
-        weight: "—",
-        blend: "—",
+        size: "-",
+        weight: "-",
+        blend: "-",
         stitching: "Selvage / hemmed top and bottom",
       },
     ],
@@ -628,12 +628,12 @@ const AUTHORED: AuthoredProduct[] = [
       { src: "/images/products/towels.jpg", alt: "Stack of folded white towels" },
       { src: "/images/products/other-textile.jpg", alt: "Close-up of plain white woven textile" },
     ],
-    variants: [{ colour: "White", size: "—", weight: "20 oz", blend: "—", stitching: "—" }],
+    variants: [{ colour: "White", size: "-", weight: "20 oz", blend: "-", stitching: "-" }],
     customisation: [
       { title: "Colours and finishes", detail: "Supplied in White." },
       {
         title: "Sizes and builds",
-        detail: "Finished size is not stated on the supplied sheet — ask and we will confirm it.",
+        detail: "Finished size is not stated on the supplied sheet, ask and we will confirm it.",
       },
       {
         title: "How it ships",
@@ -690,7 +690,7 @@ const AUTHORED: AuthoredProduct[] = [
     uom: "PCS",
     shortDescription: "Painters' drop cloth in 8 oz and 10 oz weights.",
     description:
-      "Supplied for the painting trade in two weights. The supplied sheet lists the weights and the unit only — blend, size, colour and stitching are not stated on it.",
+      "Supplied for the painting trade in two weights. The supplied sheet lists the weights and the unit only, blend, size, colour and stitching are not stated on it.",
     heroImageUrl: "/images/products/industrial-aprons.jpg",
     heroImageAlt: "White workwear textile laid flat",
     galleryImageUrls: [
@@ -698,14 +698,14 @@ const AUTHORED: AuthoredProduct[] = [
       { src: "/images/products/other-textile.jpg", alt: "Close-up of plain white woven textile" },
     ],
     variants: [
-      { colour: "Painters' grade", size: "—", weight: "8 oz", blend: "—", stitching: "—" },
-      { colour: "Painters' grade", size: "—", weight: "10 oz", blend: "—", stitching: "—" },
+      { colour: "Painters' grade", size: "-", weight: "8 oz", blend: "-", stitching: "-" },
+      { colour: "Painters' grade", size: "-", weight: "10 oz", blend: "-", stitching: "-" },
     ],
     customisation: [
       { title: "Colours and finishes", detail: "Supplied in Painters' grade." },
       {
         title: "Sizes and builds",
-        detail: "Finished size is not stated on the supplied sheet — ask and we will confirm it.",
+        detail: "Finished size is not stated on the supplied sheet, ask and we will confirm it.",
       },
       {
         title: "How it ships",
@@ -723,7 +723,7 @@ const AUTHORED: AuthoredProduct[] = [
     uom: "DZ",
     shortDescription: "100% polyester table napkin, 20″×20″, in black and white.",
     description:
-      "A square polyester napkin at 20″×20″ and 25 oz to the dozen, four-side hemmed. Black and white — the two shades a banqueting operation actually runs.",
+      "A square polyester napkin at 20″×20″ and 25 oz to the dozen, four-side hemmed. Black and white, the two shades a banqueting operation actually runs.",
     heroImageUrl: "/images/products/napkins.jpg",
     heroImageAlt: "Folded white linen napkin fabric in soft light",
     galleryImageUrls: [
@@ -833,10 +833,10 @@ const AUTHORED: AuthoredProduct[] = [
       },
       {
         colour: "White, green centre stripe",
-        size: "—",
+        size: "-",
         weight: "24 oz",
-        blend: "—",
-        stitching: "—",
+        blend: "-",
+        stitching: "-",
       },
     ],
     customisation: [
@@ -952,7 +952,7 @@ const AUTHORED: AuthoredProduct[] = [
     uom: "DZ",
     shortDescription: "All-cotton dish towel with twin green stripes, 36 oz to the dozen.",
     description:
-      "A heavy cotton dish towel at 36 oz to the dozen — the heaviest cloth in the kitchen range — hemmed and marked with twin green stripes. The supplied sheet does not state a finished size.",
+      "A heavy cotton dish towel at 36 oz to the dozen, the heaviest cloth in the kitchen range, hemmed and marked with twin green stripes. The supplied sheet does not state a finished size.",
     heroImageUrl: "/images/products/bar-mops.jpg",
     heroImageAlt: "Rolled white cotton bar mops stacked together",
     galleryImageUrls: [
@@ -965,7 +965,7 @@ const AUTHORED: AuthoredProduct[] = [
     variants: [
       {
         colour: "Twin green stripes",
-        size: "—",
+        size: "-",
         weight: "36 oz",
         blend: "100% cotton",
         stitching: "Hemmed",
@@ -975,7 +975,7 @@ const AUTHORED: AuthoredProduct[] = [
       { title: "Colours and finishes", detail: "Supplied in Twin green stripes." },
       {
         title: "Sizes and builds",
-        detail: "Finished size is not stated on the supplied sheet — ask and we will confirm it.",
+        detail: "Finished size is not stated on the supplied sheet, ask and we will confirm it.",
       },
       {
         title: "How it ships",

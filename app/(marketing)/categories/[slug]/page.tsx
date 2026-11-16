@@ -155,7 +155,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
             </h2>
             <p className="text-muted-foreground mt-3 max-w-xl text-[15px] leading-relaxed">
               We have not published individual product pages for {category.name} yet. Tell us what
-              you are specifying — composition, weight, finished size and volume — and our team will
+              you are specifying, composition, weight, finished size and volume, and our team will
               come back with options and pricing.
             </p>
             <Link

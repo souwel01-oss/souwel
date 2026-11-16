@@ -124,7 +124,7 @@ export default async function DocumentsPage() {
                       {d.type.replace("_", " ")}
                     </td>
                     <td className="text-muted-foreground px-4 py-3 text-[13px]">
-                      {d.customerProfile?.companyName ?? "—"}
+                      {d.customerProfile?.companyName ?? "-"}
                     </td>
                     <td className="text-muted-foreground px-4 py-3 text-[13px]">
                       {d.uploadedBy.name}

@@ -26,7 +26,7 @@ export async function generateMetadata({
   if (!product) return { title: "Not found" };
 
   return {
-    title: `${product.name} — Food & Beverage`,
+    title: `${product.name} | Food & Beverage`,
     description: `${product.name} in ${product.blend}${
       product.weight ? ` at ${product.weight}` : ""
     }, in ${product.colours.map((c) => c.toLowerCase()).join(", ")}.`,
