@@ -56,14 +56,14 @@ const HYPERBARIC: Shot[] = [
 ];
 
 const HYPERBARIC_TOWEL: Shot[] = [
-  { src: `${DIR}/hyperbaric/towel.jpg`, alt: "Folded white towel marked “Hyperbaric Use Only”" },
+  { src: `${DIR}/hyperbaric/towel-box.jpg`, alt: "Folded white towel marked “Hyperbaric Use Only”" },
 ];
 const HYPERBARIC_SHEET: Shot[] = [
-  { src: `${DIR}/hyperbaric/sheet.jpg`, alt: "Folded white sheet printed “Hyperbaric Use Only”" },
+  { src: `${DIR}/hyperbaric/sheet-box.jpg`, alt: "Folded white sheet printed “Hyperbaric Use Only”" },
 ];
 const HYPERBARIC_PILLOW_CASE: Shot[] = [
   {
-    src: `${DIR}/hyperbaric/pillow-case.jpg`,
+    src: `${DIR}/hyperbaric/pillow-case-box.jpg`,
     alt: "White pillow case printed “Hyperbaric Use Only”",
   },
 ];
@@ -137,7 +137,7 @@ const CHEVRON: Shot[] = [
 
 const SPECTRUM: Shot[] = [
   {
-    src: `${DIR}/spread-blanket/spectrum-new.jpg`,
+    src: `${DIR}/spread-blanket/spectrum-new-box.jpg`,
     alt: "Rolled and folded grey spectrum spread blanket with a square pattern",
   },
   {
@@ -167,7 +167,7 @@ const SPECTRUM_LINKS: Shot[] = [
 
 const SERPENTINE: Shot[] = [
   {
-    src: `${DIR}/spread-blanket/septerine-new.jpg`,
+    src: `${DIR}/spread-blanket/septerine-new-box.jpg`,
     alt: "Rolled and folded white septerine spread blanket",
   },
   {
@@ -399,6 +399,9 @@ export const HEALTH_CARE_SHEET_PHOTOS: Record<string, Shot[]> = {
       alt: "Neckline of the blue multi-stripe patient gown",
       colour: "Blue",
     },
+  ],
+  "snow-flake-iv-patient-gown": [
+    { src: `${DIR}/patient-gown/snowflake-iv-gown-fit.jpg`, alt: "Snow Flake print IV patient gown with snap shoulders and sleeves" },
   ],
   "snow-flake-print": [
     { src: `${DIR}/patient-gown/snowflake.jpg`, alt: "Patient gown in a white snowflake print" },

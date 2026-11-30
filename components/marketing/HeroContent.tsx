@@ -124,45 +124,45 @@ export function HeroContent() {
         {/* The main slogan is the page's h1. Not animated: it should be readable
             the instant the page paints. Two lines, one per half of the slogan,
             sized so neither half wraps on a desktop screen. */}
-        <h1 className="font-heading text-ivory text-[2rem] leading-[1.15] font-semibold tracking-[-0.01em] sm:text-5xl lg:text-[3.4rem]">
+        <h1 className="font-heading text-ivory text-[1.6rem] leading-[1.18] font-semibold tracking-[-0.01em] sm:text-[2.25rem] lg:text-[2.75rem]">
           Reliable supply starts with <span className="text-premium">SOUWEL</span>
-          <span className="mt-1 block text-pretty sm:mt-2 lg:whitespace-nowrap">Partnership that Powers every channel.</span>
+          <span className="mt-1 block text-pretty lg:whitespace-nowrap">Partnership that Powers every channel.</span>
         </h1>
 
-        <div data-hero="lede" data-anim-hide className="mt-7 max-w-2xl">
-          <p id="hero-more" className="text-ivory/90 text-base leading-[1.75] sm:text-lg">
+        {/* Two lines on a desktop screen, ending at "businesses." with the
+            Read more link straight after it. */}
+        <div data-hero="lede" data-anim-hide className="mt-5 max-w-[50rem]">
+          <p id="hero-more" className="text-ivory/90 text-[14px] leading-[1.7] sm:text-[16px] lg:text-[17px]">
             <span className="text-ivory font-semibold">
               USA based partner for Hospitality and Healthcare Textiles And Beyond.
             </span>{" "}
             We supply towels, linens and institutional textiles to hospitality, healthcare and
-            commercial laundry businesses. From guest rooms to hospital floors to the laundries that
-            serve them
+            commercial laundry businesses.
             {expanded ? (
               <>
-                , our focus is on consistent quality, reliable delivery that meets the demands of
-                healthcare and hospitality. We also provide textiles solutions for industries and
-                commercial businesses that depend on performance and durability every day.
+                {" "}From guest rooms to hospital floors to the laundries that serve them, our focus
+                is on consistent quality, reliable delivery that meets the demands of healthcare and
+                hospitality. We also provide textiles solutions for industries and commercial
+                businesses that depend on performance and durability every day.
               </>
-            ) : (
-              "…"
-            )}
+            ) : null}{" "}
+            <button
+              type="button"
+              onClick={() => setExpanded((v) => !v)}
+              aria-expanded={expanded}
+              aria-controls="hero-more"
+              className="text-premium hover:text-ivory focus-visible:ring-accent-gold inline-flex items-center gap-1 text-[12px] font-semibold tracking-[0.08em] whitespace-nowrap uppercase transition-colors outline-none focus-visible:ring-2"
+            >
+              {expanded ? "Read less" : "Read more"}
+              <ArrowRight
+                aria-hidden
+                className={`size-3.5 transition-transform ${expanded ? "-rotate-90" : "rotate-90"}`}
+              />
+            </button>
           </p>
-          <button
-            type="button"
-            onClick={() => setExpanded((v) => !v)}
-            aria-expanded={expanded}
-            aria-controls="hero-more"
-            className="text-premium hover:text-ivory focus-visible:ring-accent-gold mt-2.5 inline-flex items-center gap-1.5 text-sm font-semibold tracking-[0.08em] uppercase transition-colors outline-none focus-visible:ring-2"
-          >
-            {expanded ? "Read less" : "Read more"}
-            <ArrowRight
-              aria-hidden
-              className={`size-3.5 transition-transform ${expanded ? "-rotate-90" : "rotate-90"}`}
-            />
-          </button>
         </div>
 
-        <div data-hero="cta" className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+        <div data-hero="cta" className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
           {/* Both buttons hand their hover / focus / press motion to HeroCta,
               which drives it in GSAP. The `.glow-primary` and `.glow-ring-gold`
               CSS classes were removed rather than kept alongside it: those rules
@@ -195,7 +195,7 @@ export function HeroContent() {
 
         </div>
 
-        <p data-hero="note" data-anim-hide className="text-ivory/70 mt-6 text-sm">
+        <p data-hero="note" data-anim-hide className="text-ivory/70 mt-4 text-sm">
           No account required to request a quote.
         </p>
       </div>

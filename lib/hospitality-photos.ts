@@ -260,29 +260,29 @@ const BATH_SHEET: Shot[] = [
 
 const SPA_SHEET: Shot[] = [
   { src: `${DIR}/spa-sheet/plain.jpg`, alt: "Folded white spa sheet" },
-  { src: `${DIR}/spa-sheet/a.jpg`, alt: "White spa sheet with its edge folded back" },
-  { src: `${DIR}/spa-sheet/c.jpg`, alt: "Hemmed corner of a white spa sheet" },
+  { src: `${DIR}/spa-sheet/a-box.jpg`, alt: "White spa sheet with its edge folded back" },
+  { src: `${DIR}/spa-sheet/c-box.jpg`, alt: "Hemmed corner of a white spa sheet" },
 ];
 
 const DUVET_COVERS = `${DIR}/duvet-cover`;
 
 const DUVET_PLAIN: Shot[] = [
-  { src: `${DUVET_COVERS}/plain-folded.jpg`, alt: "Folded white duvet cover" },
-  { src: `${DUVET_COVERS}/plain-neat.jpg`, alt: "Neatly folded white duvet cover" },
-  { src: `${DUVET_COVERS}/plain-rolled.jpg`, alt: "Neatly rolled white duvet cover" },
+  { src: `${DUVET_COVERS}/plain-folded-box.jpg`, alt: "Folded white duvet cover" },
+  { src: `${DUVET_COVERS}/plain-neat-box.jpg`, alt: "Neatly folded white duvet cover" },
+  { src: `${DUVET_COVERS}/plain-rolled-box.jpg`, alt: "Neatly rolled white duvet cover" },
 ];
 
 const DUVET_STRIPE: Shot[] = [
-  { src: `${DUVET_COVERS}/stripe-folded.jpg`, alt: "Folded white satin-stripe duvet cover" },
-  { src: `${DUVET_COVERS}/stripe-hotel.jpg`, alt: "White satin-stripe hotel bedding, folded" },
-  { src: `${DUVET_COVERS}/stripe-stack.jpg`, alt: "Stack of white satin-stripe duvet covers" },
+  { src: `${DUVET_COVERS}/stripe-folded-box.jpg`, alt: "Folded white satin-stripe duvet cover" },
+  { src: `${DUVET_COVERS}/stripe-hotel-box.jpg`, alt: "White satin-stripe hotel bedding, folded" },
+  { src: `${DUVET_COVERS}/stripe-stack-box.jpg`, alt: "Stack of white satin-stripe duvet covers" },
 ];
 
 const MATTRESS_PROTECTORS = `${DIR}/mattress-protector`;
 
 const MATTRESS_PROTECTOR: Shot[] = [
-  { src: `${MATTRESS_PROTECTORS}/rolled.jpg`, alt: "Quilted white mattress protector, folded" },
-  { src: `${MATTRESS_PROTECTORS}/folded.jpg`, alt: "Quilted white mattress protector, folded in thirds" },
+  { src: `${MATTRESS_PROTECTORS}/rolled-box.jpg`, alt: "Quilted white mattress protector, folded" },
+  { src: `${MATTRESS_PROTECTORS}/folded-box.jpg`, alt: "Quilted white mattress protector, folded in thirds" },
   { src: `${MATTRESS_PROTECTORS}/closeup.jpg`, alt: "Close-up of a quilted mattress protector corner with its elastic strap" },
 ];
 
@@ -294,9 +294,9 @@ const MATTRESS_PROTECTOR_CARDS: Shot[] = [1, 2, 3].map((n) => ({
 const PILLOW_PROTECTORS = `${DIR}/pillow-protector`;
 
 const PILLOW_PROTECTOR: Shot[] = [
-  { src: `${PILLOW_PROTECTORS}/pair-a.jpg`, alt: "Pair of white pillows in protectors" },
-  { src: `${PILLOW_PROTECTORS}/pair-c.jpg`, alt: "Two white pillow protectors stacked" },
-  { src: `${PILLOW_PROTECTORS}/zip.jpg`, alt: "White pillow protector with its zip partly open" },
+  { src: `${PILLOW_PROTECTORS}/pair-a-box.jpg`, alt: "Pair of white pillows in protectors" },
+  { src: `${PILLOW_PROTECTORS}/pair-c-box.jpg`, alt: "Two white pillow protectors stacked" },
+  { src: `${PILLOW_PROTECTORS}/zip-box.jpg`, alt: "White pillow protector with its zip partly open" },
 ];
 
 const PILLOW_PROTECTOR_CARDS: Shot[] = [1, 2, 3].map((n) => ({
@@ -307,12 +307,12 @@ const PILLOW_PROTECTOR_CARDS: Shot[] = [1, 2, 3].map((n) => ({
 const FLAT_SHEETS = `${DIR}/flat-sheets`;
 
 const FLAT_SHEET_SOLID: Shot[] = [
-  { src: `${FLAT_SHEETS}/solid-folded.jpg`, alt: "Folded white solid flat sheet" },
-  { src: `${FLAT_SHEETS}/solid-hem.jpg`, alt: "Stitched hem at the corner of a white flat sheet" },
+  { src: `${FLAT_SHEETS}/solid-folded-box.jpg`, alt: "Folded white solid flat sheet" },
+  { src: `${FLAT_SHEETS}/solid-hem-box.jpg`, alt: "Stitched hem at the corner of a white flat sheet" },
 ];
 
 const FLAT_SHEET_STRIPE: Shot[] = [
-  { src: `${FLAT_SHEETS}/stripe-folded.jpg`, alt: "Folded white satin stripe flat sheet" },
+  { src: `${FLAT_SHEETS}/stripe-folded-box.jpg`, alt: "Folded white satin stripe flat sheet" },
   {
     src: `${FLAT_SHEETS}/stripe-hem.jpg`,
     alt: "Stitched hem at the corner of a white satin stripe flat sheet",
@@ -322,25 +322,25 @@ const FLAT_SHEET_STRIPE: Shot[] = [
 const FITTED_SHEETS = `${DIR}/fitted-sheets`;
 
 const FITTED_SHEET: Shot[] = [
-  { src: `${FITTED_SHEETS}/folded.jpg`, alt: "Folded white fitted sheet" },
+  { src: `${FITTED_SHEETS}/folded-box.jpg`, alt: "Folded white fitted sheet" },
   { src: `${FITTED_SHEETS}/elastic.jpg`, alt: "Elasticated edge of a white fitted sheet" },
 ];
 
 const PILLOW_CASES = `${DIR}/pillow-case`;
 
 const PILLOW_CASE_PLAIN: Shot[] = [
-  { src: `${PILLOW_CASES}/plain-pair.jpg`, alt: "Two pillows in white plain pillow cases" },
-  { src: `${PILLOW_CASES}/plain-stacked.jpg`, alt: "Two white pillow cases stacked flat" },
-  { src: `${PILLOW_CASES}/plain-flat.jpg`, alt: "White pillow cases laid flat, showing the hem" },
+  { src: `${PILLOW_CASES}/plain-pair-box.jpg`, alt: "Two pillows in white plain pillow cases" },
+  { src: `${PILLOW_CASES}/plain-stacked-box.jpg`, alt: "Two white pillow cases stacked flat" },
+  { src: `${PILLOW_CASES}/plain-flat-box.jpg`, alt: "White pillow cases laid flat, showing the hem" },
 ];
 
 // The easy-fit shot belongs here only: the sheet gives this row the EZ Fit hem,
 // and the plain rows an open end.
 const PILLOW_CASE_STRIPE: Shot[] = [
-  { src: `${PILLOW_CASES}/stripe-pair.jpg`, alt: "Two pillows in white satin stripe pillow cases" },
+  { src: `${PILLOW_CASES}/stripe-pair-box.jpg`, alt: "Two pillows in white satin stripe pillow cases" },
   { src: `${PILLOW_CASES}/stripe-single.jpg`, alt: "A pillow in a white satin stripe pillow case" },
   {
-    src: `${PILLOW_CASES}/stripe-easy-fit.jpg`,
+    src: `${PILLOW_CASES}/stripe-easy-fit-box.jpg`,
     alt: "Satin stripe pillow cases with a close-up of the easy-fit side opening",
   },
 ];
@@ -579,16 +579,16 @@ export const TERRY_PRODUCT_PHOTOS: Record<string, Shot[]> = {
   "classic-terry-towels-100-cotton": CLASSIC_TERRY_NEW,
   "classic-terry-towels-80-20-poly": CLASSIC_TERRY_NEW,
   "classic-dobby-towels": [
-    { src: `${TERRY_NEW}/classic-dobby-new.jpg`, alt: "White classic dobby towels with a woven border" },
+    { src: `${TERRY_NEW}/classic-dobby-new-box.jpg`, alt: "White classic dobby towels with a woven border" },
   ],
   "plain-quad-cam-towel": [
-    { src: `${TERRY_NEW}/plain-quad-cam-new.jpg`, alt: "White plain quad cam towels, stacked" },
+    { src: `${TERRY_NEW}/plain-quad-cam-new-box.jpg`, alt: "White plain quad cam towels, stacked" },
   ],
   "pique-weave-towel": [
-    { src: `${TERRY_NEW}/pique-weave-new.jpg`, alt: "White pique weave towels with a waffle border" },
+    { src: `${TERRY_NEW}/pique-weave-new-box.jpg`, alt: "White pique weave towels with a waffle border" },
   ],
   "piano-key-towel": [
-    { src: `${TERRY_NEW}/piano-key-new.jpg`, alt: "White piano key towels with a ribbed border" },
+    { src: `${TERRY_NEW}/piano-key-new-box.jpg`, alt: "White piano key towels with a ribbed border" },
   ],
 };
 

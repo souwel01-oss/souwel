@@ -15,7 +15,7 @@ import { categoryHref } from "@/lib/site-config";
 const RANGES = [
   {
     slug: "hospitality",
-    image: "hospitality-model.jpg",
+    image: "hospitality-model-v2.jpg",
     name: "Hospitality",
     audience: "Hotels, Resorts and Guest Stays",
     line: "For the rooms where people unwind and drift off.",
@@ -31,7 +31,7 @@ const RANGES = [
   },
   {
     slug: "commercial-automotive",
-    image: "commercial-model.jpg",
+    image: "commercial-model-v2.jpg",
     name: "Commercial",
     audience: "Commercial Laundries, Institutions, Industrial Teams and Facilities",
     line: "For the cycles that keep running behind the scenes.",

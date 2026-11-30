@@ -28,6 +28,12 @@ export const PRODUCT_PHOTOS: Record<string, Shot[]> = {
 /** Shots per Commercial line, keyed by its slug in lib/commercial.ts. */
 export const LINE_PHOTOS: Record<string, Shot[]> = {
   "shop-towel": SHOP_TOWEL,
+  "microfiber-towel": [
+    {
+      src: `${DIR}/microfiber-towel/colours-box.jpg`,
+      alt: "Stack of microfiber towels in blue, grey, purple and brown",
+    },
+  ],
   // The two Institutional Laundry lines are the other ranges; their cards
   // show a photograph from each.
   hospitality: [

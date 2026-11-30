@@ -380,6 +380,8 @@ export const HEALTH_CARE_PRODUCTS: Record<string, HcProduct[]> = {
       variants: [v("PGMULSTRPBLU", "Blue"), v("PGMULSTRPGRN", "Green")],
     }),
     gown("snow-flake-print", "Snow Flake Print", 15, "4.10 OZ/SY", "PGSNOF"),
+    // The IV gown in Snow Flake, listed here too: same row as the IV Gown sheet.
+    gown("snow-flake-iv-patient-gown", "Snow Flake IV Patient Gown", 10, "4.10 OZ/SY", "IVGSNOF"),
     gown("demure-print", "Demure Print", 15, null, "PGDMR"),
     gown("snow-flake-black", "Snow Flake Black", 15, null, "PGSNOFBLK"),
     gown("leaf-print", "Leaf Print", 15, "4.10 OZ/SY", "PGLEAF"),
@@ -415,6 +417,18 @@ export const HEALTH_CARE_PRODUCTS: Record<string, HcProduct[]> = {
   ],
 
   "receiving-blanket": [
+    // Hand Print: not on the client's sheet yet. Size taken from the other
+    // 36"X40" prints; SKU provisional and weight left out until confirmed.
+    product("hand-print-baby-blanket", "Hand Print Baby Blanket", {
+      blend: "100% Cotton",
+      packing: "25 DZ / BULK CASE",
+      case: DZ(25),
+      facts: [size('36"X40"')],
+      variantLabel: "Design",
+      variants: [v("BB3640HANDPRT", "Hand Print Baby Blanket")],
+    }),
+    baby("little-foot-print-baby-blanket", "Little Foot Print Baby Blanket", '36"X40"', "7 LBS", "BB3640FOOT"),
+    baby("duck-print-baby-blanket", "Duck Print Baby Blanket", '36"X40"', "7 LBS", "BB3640DUCK"),
     baby("printed-baby-blanket", "Printed Pink/Blue Baby Blanket", '30"X40"', "3.30 LBS", "BB3040"),
     baby(
       "woven-stripes-baby-blanket",
@@ -423,9 +437,6 @@ export const HEALTH_CARE_PRODUCTS: Record<string, HcProduct[]> = {
       "4 LBS",
       "BB3636WSTRP"
     ),
-    baby("little-hands-baby-blanket", "Little Hands Baby Blanket", '36"X40"', "5 LBS", "BB3640HAND"),
-    baby("little-foot-print-baby-blanket", "Little Foot Print Baby Blanket", '36"X40"', "7 LBS", "BB3640FOOT"),
-    baby("duck-print-baby-blanket", "Duck Print Baby Blanket", '36"X40"', "7 LBS", "BB3640DUCK"),
   ],
 };
 

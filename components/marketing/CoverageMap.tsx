@@ -93,14 +93,14 @@ export function CoverageMap() {
               white studio background, so the card is white in both themes and the
               people stand on its bottom edge. */}
           <Reveal variant="scale" className="flex lg:col-span-7">
-            <figure className="relative isolate aspect-[6/5] w-full overflow-hidden rounded-2xl bg-[#f9f4ee] lg:aspect-auto lg:min-h-[28rem]">
+            <figure className="relative isolate aspect-[6/5] w-full overflow-hidden rounded-2xl bg-[#f7f2f0] lg:aspect-auto lg:min-h-[28rem]">
               <Image
-                src="/images/categories/coverage-team-ivory.jpg"
+                src="/images/categories/scale-team.jpg"
                 alt="A housekeeper with fresh towels, a chef in an apron and a mechanic with a shop cloth: the teams Souwel supplies"
                 fill
                 sizes="(max-width: 1024px) 100vw, 58vw"
                 quality={90}
-                className="object-cover object-bottom"
+                className="object-contain object-bottom"
               />
             </figure>
           </Reveal>

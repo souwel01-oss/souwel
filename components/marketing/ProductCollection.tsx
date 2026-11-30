@@ -59,7 +59,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Napkins",
     tagline: "Simple, Elegant, Reliable",
-    href: "/categories/hospitality",
+    href: "/hospitality/food-beverage/napkin",
     image: "/images/products/napkins-hotel-staff.jpg",
     alt: "Hotel server in a black vest laying a white napkin on a set table",
     palette: ["#7C9BBE", "#1B3A5C", "#08152A"],
@@ -68,7 +68,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Bed Sheets",
     tagline: "Soft Comfort, Every Night",
-    href: "/categories/hospitality",
+    href: "/hospitality/bed-linen/flat-sheets",
     image: "/images/products/bed-sheets-hd.jpg",
     alt: "Two housekeepers spreading a fresh white sheet over a hotel bed",
     palette: ["#C99098", "#7A2233", "#3E0B16"],
@@ -77,7 +77,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Pillow Covers",
     tagline: "Comfort That Lasts",
-    href: "/categories/hospitality",
+    href: "/hospitality/bed-linen/pillow-case",
     image: "/images/products/pillow-covers-housekeeper.jpg",
     alt: "Housekeeper arranging pillows on a hotel bed",
     palette: ["#F4ECDD", "#C6B69C", "#8A7A63"],
@@ -86,7 +86,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Aprons",
     tagline: "Tough Enough for the Job",
-    href: "/categories/institutional-laundry",
+    href: "/hospitality/food-beverage/aprons",
     image: "/images/products/aprons-chef-close.jpg",
     alt: "Chef in a black apron whisking at a restaurant stove",
     palette: ["#ADB98C", "#4A5C2F", "#232B14"],
@@ -95,7 +95,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Duvet Covers",
     tagline: "Cozy, Durable, Dependable",
-    href: "/categories/hospitality",
+    href: "/hospitality/bed-linen/duvet-cover",
     image: "/images/products/duvet-covers-housekeepers.jpg",
     alt: "Two housekeepers spreading a tan duvet cover across a hotel bed",
     palette: ["#E6D5B8", "#A08761", "#5A4229"],
@@ -108,7 +108,7 @@ const PRODUCTS: Product[] = [
     // loses its right-edge anchor.
     name: "Bar Mops",
     tagline: "Built for the Busiest Shifts",
-    href: "/categories/institutional-laundry",
+    href: "/hospitality/food-beverage/bar-mop",
     image: "/images/products/bar-mops-wiping.jpg",
     alt: "Hand wiping a counter with a striped cloth",
     palette: ["#9DAEB9", "#44545F", "#1B242B"],
@@ -118,7 +118,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Towels",
     tagline: "Absorbent Comfort, Every Time",
-    href: "/categories/hospitality",
+    href: "/hospitality/terry-towels",
     image: "/images/products/towels-hd.jpg",
     alt: "Housekeeper holding a stack of folded white towels",
     focus: "50% 82%",
@@ -128,7 +128,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Other Textile & Linen",
     tagline: "More Ways We Can Help",
-    href: "/health-care",
+    href: "/hospitality",
     image: "/images/products/other-textile-linen.jpg",
     alt: "Stack of neatly folded linens in green, cream, pink, red, mustard and navy",
     palette: ["#DEC489", "#8A6E2C", "#43350F"],

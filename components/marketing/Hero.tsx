@@ -19,19 +19,17 @@ import { HeroContent } from "@/components/marketing/HeroContent";
 const HERO_VIDEO_ID = "rOzAV40WgMA";
 
 export function Hero() {
+  // Fills the first screen under the sticky header (72px), so the next
+  // section starts below the fold rather than peeking into the hero.
   return (
-    <section className="bg-navy text-ivory relative isolate overflow-hidden">
+    <section className="bg-navy text-ivory relative isolate flex min-h-[calc(100svh-72px)] items-center overflow-hidden">
       <HeroVideoBackground videoId={HERO_VIDEO_ID} label="Souwel textile manufacturing footage" />
 
       {/* Ambient glow sits above the video scrim but below the copy, so it adds
           depth without ever coming between the reader and the text. */}
       <Atmosphere variant="hero" />
 
-      {/* Top padding is deliberately much smaller than the bottom: the eyebrow
-          label that used to occupy this space is gone, and the section already
-          sits below a sticky header. Symmetric padding left the heading
-          stranded in the middle of the frame. */}
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 pt-10 pb-20 sm:px-6 sm:pt-12 sm:pb-24 lg:px-8 lg:pt-14 lg:pb-28">
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <HeroContent />
       </div>
     </section>
