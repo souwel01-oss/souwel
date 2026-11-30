@@ -252,6 +252,14 @@ export const PRODUCT_PHOTOS: Record<string, Shot[]> = {
  * For the lines the client's shoot does not cover: Hyperbaric Towel, Hyperbaric
  * Sheet, Pillow Case and Flannel Blanket.
  */
+/**
+ * For a product with no photograph of its own. Better than borrowing the photo
+ * of another product on the same page, which reads as the wrong item.
+ */
+const COMING_SOON: Shot[] = [
+  { src: "/images/health-care/photo-coming-soon.jpg", alt: "Photo coming soon" },
+];
+
 export const STAND_INS: Shot[] = [
   { src: "/images/products/bed-sheets.jpg", alt: "Bed made up in white sheets and pillows" },
   { src: "/images/products/other-textile.jpg", alt: "Close-up of plain white woven textile" },
@@ -318,7 +326,7 @@ const cam = (name: string, alt: string): Shot[] =>
  *     the shoot's folders say SNG CAM and DBL CAM, so 1627SC275, 2244SC6,
  *     2448SCB and 2448DCB each take their own folder. 24X50 has no folder.
  *   - Surged wash cloth, 24X50 bath towels, Natural bath blanket, Multistripe,
- *     Open Weave, Checkers, Odyssey and Little Hands have no folder, so they
+ *     Open Weave, Checkers and Odyssey have no folder, so they
  *     show their category's set rather than a neighbour's photograph.
  *   - The knitted fitted sheet folder does not say which weight it is, so the
  *     24 Oz and the 27 Oz show it both.
@@ -328,6 +336,38 @@ const cam = (name: string, alt: string): Shot[] =>
 const BATH_TOWEL_PLAIN: Shot[] = cam("bath-towel-plain-27x54", "Stack of white plain bath towels");
 
 export const HEALTH_CARE_SHEET_PHOTOS: Record<string, Shot[]> = {
+  "hand-print-baby-blanket": [
+    {
+      src: `${DIR}/receiving-blanket/hand-print-fit.jpg`,
+      alt: "Three folded white baby blankets printed with coloured hand prints",
+    },
+  ],
+  "open-weave-blanket": [
+    {
+      src: `${DIR}/spread-blanket/open-weave-fit.jpg`,
+      alt: "Three white open weave blankets, folded and stacked",
+    },
+  ],
+  "odyssey-spreads-blanket": [
+    {
+      src: `${DIR}/spread-blanket/odyssey-fit.jpg`,
+      alt: "Odyssey spread blankets folded in green, white, blue and beige",
+    },
+  ],
+  // No photograph yet: a placeholder rather than another product's photo.
+  "multistripe-spread-blanket": COMING_SOON,
+  "checkers-blankets": COMING_SOON,
+  "bed-sheet-t180": COMING_SOON,
+  "fitted-sheet": COMING_SOON,
+  "pillow-case-t180": COMING_SOON,
+  // The IV gown in Snow Flake is the same gown as the patient-gown entry.
+  "iv-snow-flake": [
+    {
+      src: `${DIR}/patient-gown/snowflake-iv-gown-fit.jpg`,
+      alt: "Snow Flake print IV patient gown with snap shoulders and sleeves",
+    },
+  ],
+
   // Towels
   // At the client's request these two show the shoot's "WASH CLOTH FT" and
   // "HAND TOWEL FT WHITE" folders (Day 6).
@@ -371,13 +411,20 @@ export const HEALTH_CARE_SHEET_PHOTOS: Record<string, Shot[]> = {
   ],
 
   // Bath blankets
+  // The shoot's only unbleached (natural) bath blanket.
+  "natural-bath-blanket": [BATH_BLANKET[1]],
   "white-bath-blanket": [BATH_BLANKET[2]],
   "blue-stripe-bath-blanket": [BATH_BLANKET[0], BATH_BLANKET[1]],
 
   // Spread blankets
   "herringbone-spread-blanket": HERRINGBONE,
-  "septerine-spread-blanket": SERPENTINE,
-  "spectrum-spread-blanket": [SPECTRUM[0], SPECTRUM[1]],
+  "septerine-spread-blanket": [
+    {
+      src: `${DIR}/spread-blanket/septerine-fit.jpg`,
+      alt: "Two folded white septerine spread blankets with a chevron weave",
+    },
+  ],
+  "spectrum-spread-blanket": [SPECTRUM[0]],
   "spectrum-spread-blanket-links": SPECTRUM_LINKS,
   "chevron-spread-blanket": CHEVRON,
   "chevron-spread-blanket-polyester": CHEVRON,
@@ -385,26 +432,23 @@ export const HEALTH_CARE_SHEET_PHOTOS: Record<string, Shot[]> = {
   // Patient gowns
   "multistripe-print-twill-weave": [
     {
-      src: `${DIR}/patient-gown/stripes-blue.jpg`,
+      src: `${DIR}/patient-gown/multistripe-blue-white.jpg`,
       alt: "Patient gown in a blue multi-stripe print",
       colour: "Blue",
     },
-    {
-      src: `${DIR}/patient-gown/stripes-green.jpg`,
-      alt: "Patient gown in a green multi-stripe print",
-      colour: "Green",
-    },
-    {
-      src: `${DIR}/patient-gown/stripes-blue-neck.jpg`,
-      alt: "Neckline of the blue multi-stripe patient gown",
-      colour: "Blue",
-    },
+  ],
+  "compass-print": [
+    { src: `${DIR}/patient-gown/compass-print-fit.jpg`, alt: "Compass Print patient gown" },
+  ],
+  "leaf-print": [
+    { src: `${DIR}/patient-gown/leaf-print-green.jpg`, alt: "Patient gown in a green leaf print" },
+    { src: `${DIR}/patient-gown/leaf-print-blue.jpg`, alt: "Patient gown in a blue leaf print" },
   ],
   "snow-flake-iv-patient-gown": [
     { src: `${DIR}/patient-gown/snowflake-iv-gown-fit.jpg`, alt: "Snow Flake print IV patient gown with snap shoulders and sleeves" },
   ],
   "snow-flake-print": [
-    { src: `${DIR}/patient-gown/snowflake.jpg`, alt: "Patient gown in a white snowflake print" },
+    { src: `${DIR}/patient-gown/snowflake-print-white.jpg`, alt: "Patient gown in a white snowflake print" },
   ],
   "snow-flake-black": [
     {

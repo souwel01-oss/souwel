@@ -477,7 +477,8 @@ export const BED_LINEN_PHOTOS: Record<string, { card: Shot; gallery: Shot[] }> =
       src: `${DUVET_COVERS}/card-stripe.jpg`,
       alt: "Housekeeper making a hotel bed with a white satin-stripe duvet cover",
     },
-    gallery: DUVET_STRIPE,
+    // The client's pick: only the rolled stripe shot.
+    gallery: [DUVET_STRIPE[2]],
   },
   "mattress-protector": { card: MATTRESS_PROTECTOR_CARDS[0], gallery: MATTRESS_PROTECTOR },
   "pillow-protector": { card: PILLOW_PROTECTOR_CARDS[0], gallery: PILLOW_PROTECTOR },
