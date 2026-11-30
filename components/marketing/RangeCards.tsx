@@ -23,7 +23,7 @@ const RANGES = [
   },
   {
     slug: "health-care",
-    image: "healthcare-model.jpg",
+    image: "healthcare-model-v2.jpg",
     name: "Healthcare",
     audience: "Hospitals and Care Facilities",
     line: "For patient rooms and care spaces, day after day.",
