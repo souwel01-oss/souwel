@@ -283,7 +283,7 @@ export function ProductCollection() {
             size="lg"
             className="bg-premium hover:bg-premium/90 glow-ring-gold h-12 rounded-full px-8 text-base font-semibold text-[#0A2540]"
           >
-            <Link href="/categories/hospitality">
+            <Link href="/products">
               View All Products
               <ArrowRight className="size-4" />
             </Link>
