@@ -531,6 +531,13 @@ export const LINE_PHOTOS: Record<string, Shot[]> = {
 
   // Food & Beverage
   "bar-mop": BAR_MOP,
+  "bar-mop-ribbed": [
+    {
+      src: `${DIR}/bar-mop/ribbed-white-box.jpg`,
+      alt: "Stack of white ribbed bar mops",
+      colour: "White",
+    },
+  ],
   "kitchen-towel": KITCHEN_TOWEL,
   "glass-towel": GLASS_TOWEL,
   "bistro-napkin": BISTRO_NAPKIN,

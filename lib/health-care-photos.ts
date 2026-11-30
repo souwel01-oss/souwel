@@ -332,6 +332,9 @@ export const HEALTH_CARE_SHEET_PHOTOS: Record<string, Shot[]> = {
   // At the client's request these two show the shoot's "WASH CLOTH FT" and
   // "HAND TOWEL FT WHITE" folders (Day 6).
   "wash-cloth-hemmed": cam("full-terry-wash", "Stack of white wash cloths"),
+  "wash-cloth-surged": [
+    { src: `${DIR}/towels/wash-cloth-surged-box.jpg`, alt: "Stack of white surged wash cloths" },
+  ],
   "hand-towel": cam("full-terry-hand", "Stack of white hand towels"),
   // The three terry towels from "Health Care Addition". Single and double cam
   // take their cam folders; "FT" in the shoot's hand towel and wash cloth
@@ -399,6 +402,18 @@ export const HEALTH_CARE_SHEET_PHOTOS: Record<string, Shot[]> = {
   ],
   "snow-flake-print": [
     { src: `${DIR}/patient-gown/snowflake.jpg`, alt: "Patient gown in a white snowflake print" },
+  ],
+  "snow-flake-black": [
+    {
+      src: `${DIR}/patient-gown/snow-flake-black-fit.jpg`,
+      alt: "Grey patient gown with a dark snowflake print",
+    },
+  ],
+  "demure-print": [
+    {
+      src: `${DIR}/patient-gown/demure-print-fit.jpg`,
+      alt: "White patient gown with a small navy flower print",
+    },
   ],
 
   // Absorbent towels
